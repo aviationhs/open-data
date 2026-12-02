@@ -1,0 +1,4 @@
+icao,wingspan_limit_ft,weight_limit_lb,landing_weight_limit_lb,note,source
+KASE,95,,100000,"Wingspan capped at 95 ft; maximum landing weight 100,000 lb on dual wheels.",Aspen/Pitkin County Airport published aircraft limitations
+KTEB,,100000,,"No aircraft over 100,000 lb actual gross weight may land, take off or taxi. Prior permission required.",Port Authority of NY & NJ
+KSMO,,,,"Runway shortened to 3,500 ft in 2017; the airport is scheduled to close at the end of 2028.",City of Santa Monica

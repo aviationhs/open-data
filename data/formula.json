@@ -1,0 +1,9 @@
+{
+  "routing_factor": 1.06,
+  "ground_allowance_hours": 0.4,
+  "daily_minimum_hours": 2.0,
+  "per_leg_fees_usd": 850.0,
+  "federal_excise_tax": 0.075,
+  "runway_allowance_per_1000ft_elevation": 0.09,
+  "fuel_stop_hours": 0.75
+}

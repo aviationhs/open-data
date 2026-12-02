@@ -1,0 +1,15 @@
+{
+  "rows": {
+    "airports.csv": 847,
+    "runways.csv": 1703,
+    "airport-limits.csv": 3,
+    "aircraft.csv": 25,
+    "part135-operators.csv": 1757,
+    "part135-aircraft.csv": 11516,
+    "field-temperature.csv": 697,
+    "jet-fuel-monthly.csv": 72,
+    "taxes-and-fees.csv": 11
+  },
+  "part135_list_as_of": "2026-11-23",
+  "military_by_name": 96
+}

@@ -1,0 +1,848 @@
+icao,iata,name,city,state,latitude,longitude,elevation_ft,runway_count,longest_runway_ft,source,military_by_name
+KDEN,DEN,Denver International Airport,Denver,CO,39.86003,-104.67379,5434,6,16000,FAA,no
+KEDW,EDW,Edwards Air Force Base,Edwards,CA,34.91078,-117.88639,2311,3,15024,FAA,yes
+KTTS,,Space Florida Launch and Landing Facility,Titusville,FL,28.615,-80.6945,8,1,15001,FAA,no
+KVBG,VBG,Vandenberg Space Force Base,Lompoc,CA,34.7373,-120.584,368,1,15000,FAA,yes
+KLAS,LAS,Harry Reid International Airport,Las Vegas,NV,36.08336,-115.15182,2183,4,14835,FAA,no
+PAEI,EIL,Eielson Air Force Base,Fairbanks,AK,64.6657,-147.102,548,1,14530,FAA,yes
+KJFK,JFK,John F. Kennedy International Airport,New York,NY,40.63945,-73.77932,13,4,14511,FAA,no
+KNFL,NFL,Fallon Naval Air Station,Fallon,NV,39.4166,-118.701,3935,3,14001,FAA,yes
+KSKA,SKA,Fairchild Air Force Base,Spokane,WA,47.6151,-117.656,2462,1,13899,FAA,yes
+KABQ,ABQ,Albuquerque International Sunport,Albuquerque,NM,35.03998,-106.60892,5355,3,13793,FAA,no
+KDMA,DMA,Davis Monthan Air Force Base,Tucson,AZ,32.1665,-110.883,2704,1,13645,FAA,yes
+KBIF,BIF,Biggs Army Air Field (Fort Bliss),Fort Bliss/El Paso,TX,31.8495,-106.38,3947,1,13554,FAA,yes
+KMUO,MUO,Mountain Home Air Force Base,Mountain Home,ID,43.0436,-115.872,2996,1,13510,FAA,yes
+KMWH,MWH,Grant County International Airport,Moses Lake,WA,47.2077,-119.32,1189,5,13503,FAA,no
+KAMA,AMA,Rick Husband Amarillo International Airport,Amarillo,TX,35.21786,-101.70644,3607,2,13502,FAA,no
+KNLC,NLC,Lemoore Naval Air Station (Reeves Field) Airport,Lemoore,CA,36.333,-119.952,228,2,13502,FAA,yes
+KCOS,COS,City of Colorado Springs Municipal Airport,Colorado Springs,CO,38.8058,-104.701,6187,3,13500,FAA,no
+KDYS,DYS,Dyess Air Force Base,Abilene,TX,32.4208,-99.8546,1790,3,13500,FAA,yes
+KHIF,HIF,Hill Air Force Base,Ogden,UT,41.12403,-111.97309,4789,1,13500,FAA,yes
+KRCA,RCA,Ellsworth Air Force Base,Rapid City,SD,44.145,-103.104,3276,1,13497,FAA,yes
+KLTS,LTS,Altus Air Force Base,Altus,OK,34.6671,-99.2667,1382,3,13440,FAA,yes
+KDFW,DFW,Dallas Fort Worth International Airport,Dallas-Fort Worth,TX,32.8968,-97.038,606,7,13401,FAA,no
+KRIV,RIV,March Air Reserve Base,Riverside,CA,33.8807,-117.259,1536,2,13302,FAA,yes
+KNYL,YUM,Yuma International Airport / Marine Corps Air Station Yuma,Yuma,AZ,32.65094,-114.60938,213,3,13300,FAA,no
+KMIB,MIB,Minot Air Force Base,Minot,ND,48.4156,-101.358,1666,1,13198,FAA,yes
+KSPS,SPS,Wichita Falls Municipal Airport / Sheppard Air Force Base,Wichita Falls,TX,33.9888,-98.4919,1019,4,13100,FAA,no
+KMIA,MIA,Miami International Airport,Miami,FL,25.79601,-80.28975,9,4,13016,FAA,no
+KORD,ORD,Chicago O'Hare International Airport,Chicago,IL,41.9786,-87.9048,680,8,13000,FAA,no
+KROW,ROW,Roswell Air Center Airport,Roswell,NM,33.3016,-104.531,3671,2,13000,FAA,no
+KLAX,LAX,Los Angeles International Airport,Los Angeles,CA,33.9425,-118.408,128,4,12923,FAA,no
+KHMN,HMN,Holloman Air Force Base,Alamogordo,NM,32.8525,-106.107,4093,3,12922,FAA,yes
+KDOV,DOV,Dover Civil Air Terminal/Dover Air Force Base,Dover,DE,39.1295,-75.466,29,2,12903,FAA,no
+KLNK,LNK,Lincoln Airport,Lincoln,NE,40.84488,-96.76178,1219,3,12901,FAA,no
+KFOE,FOE,Topeka Regional Airport,Topeka,KS,38.9509,-95.6636,1078,2,12803,FAA,no
+KFFO,FFO,Wright-Patterson Air Force Base,Dayton,OH,39.8261,-84.0483,823,2,12600,FAA,yes
+KHSV,HSV,Huntsville International Airport,Huntsville,AL,34.63624,-86.77438,629,2,12600,FAA,no
+KVQQ,VQQ,Cecil Airport,Jacksonville,FL,30.2187,-81.8767,80,4,12504,FAA,no
+KMHV,MHV,Mojave Air &  Space Port,Mojave,CA,35.05639,-118.14534,2801,3,12503,FAA,no
+KGUS,GUS,Grissom Air Reserve Base,Peru,IN,40.6481,-86.1521,811,1,12501,FAA,yes
+KSZL,SZL,Whiteman Air Force Base,Knob Noster,MO,38.7303,-93.5479,871,1,12400,FAA,yes
+PANC,ANC,Ted Stevens Anchorage International Airport,Anchorage,AK,61.179,-149.99256,151,3,12400,FAA,no
+KATL,ATL,Hartsfield Jackson Atlanta International Airport,Atlanta,GA,33.6367,-84.4281,1026,5,12390,FAA,no
+PHNL,HNL,Daniel K. Inouye International Airport,"Honolulu, Oahu",HI,21.31839,-157.92567,14,4,12360,FAA,no
+KRDR,RDR,Grand Forks Air Force Base,Grand Forks,ND,47.9611,-97.4012,911,1,12351,FAA,yes
+KSLN,SLN,Salina Municipal Airport,Salina,KS,38.791,-97.6522,1288,4,12301,FAA,no
+KAUS,AUS,Austin Bergstrom International Airport,Austin,TX,30.19753,-97.66201,542,2,12250,FAA,no
+KNBC,,Beaufort MCAS - Merritt Field,Beaufort,SC,32.4774,-80.7232,37,2,12202,FAA,yes
+KONT,ONT,Ontario International Airport,Ontario,CA,34.056,-117.601,944,2,12197,FAA,no
+KLCK,LCK,Rickenbacker International Airport,Columbus,OH,39.8138,-82.9278,744,2,12103,FAA,no
+KELP,ELP,El Paso International Airport,El Paso,TX,31.80991,-106.37561,3962,3,12020,FAA,no
+KBHM,BHM,Birmingham-Shuttlesworth International Airport,Birmingham,AL,33.56288,-86.75071,650,2,12007,FAA,no
+KIAB,IAB,McConnell Air Force Base,Wichita,KS,37.6219,-97.2682,1372,2,12007,FAA,yes
+KMCO,MCO,Orlando International Airport,Orlando,FL,28.4294,-81.309,96,4,12005,FAA,no
+KCBM,CBM,Columbus Air Force Base,Columbus,MS,33.6438,-88.4438,218,3,12004,FAA,yes
+KVPS,VPS,Destin-Fort Walton Beach Airport,Valparaiso,FL,30.48131,-86.51584,84,2,12004,FAA,no
+KDTW,DTW,Detroit Metropolitan Wayne County Airport,Detroit,MI,42.21377,-83.35379,645,6,12003,FAA,no
+KPMD,PMD,Palmdale Regional Airport / USAF Plant 42 Airport,Palmdale,CA,34.6294,-118.085,2542,3,12002,FAA,no
+KSLC,SLC,Salt Lake City International Airport,Salt Lake City,UT,40.78886,-111.97987,4231,4,12002,FAA,no
+KBAB,BAB,Beale Air Force Base,Beale Air Force Base,CA,39.1361,-121.437,113,1,12001,FAA,yes
+KCVG,CVG,Cincinnati Northern Kentucky International Airport,Cincinnati / Covington,KY,39.0488,-84.6678,896,4,12001,FAA,no
+KFHU,FHU,Sierra Vista Municipal Airport / Libby Army Air Field,Fort Huachuca / Sierra Vista,AZ,31.58738,-110.34822,4719,3,12001,FAA,no
+KIAH,IAH,George Bush Intercontinental Airport,Houston,TX,29.9844,-95.3414,96,5,12001,FAA,no
+KLRF,LRF,Little Rock Air Force Base,Jacksonville,AR,34.9169,-92.1497,312,2,12001,FAA,yes
+KNTU,NTU,Oceana Naval Air Station,Virginia Beach,VA,36.8207,-76.0335,22,4,12001,FAA,yes
+KWRB,WRB,Robins Air Force Base,Warner Robins,GA,32.6401,-83.5919,294,1,12001,FAA,yes
+KNKX,NKX,Miramar Marine Corps Air Station - Mitscher Field,San Diego,CA,32.8684,-117.143,477,2,12000,FAA,yes
+KPHL,PHL,Philadelphia International Airport,Philadelphia,PA,39.8719,-75.2411,36,4,12000,FAA,no
+KRSW,RSW,Southwest Florida International Airport,Fort Myers,FL,26.53468,-81.75282,30,1,12000,FAA,no
+KXTA,,Homey (Area 51) Airport,Groom Lake,NV,37.235,-115.811,4462,1,12000,OurAirports,no
+KNFW,FWH,NAS Fort Worth JRB / Carswell Field,Fort Worth,TX,32.7692,-97.4415,650,2,11999,FAA,yes
+KFWA,FWA,Fort Wayne International Airport,Fort Wayne,IN,40.9789,-85.19446,814,3,11981,FAA,no
+KSEA,SEA,Seattle–Tacoma International Airport,Seattle,WA,47.44794,-122.31028,432,3,11901,FAA,no
+KSDF,SDF,Louisville Muhammad Ali International Airport,Louisville,KY,38.1706,-85.73508,501,3,11887,FAA,no
+KSFO,SFO,San Francisco International Airport,San Francisco,CA,37.61981,-122.37482,13,4,11870,FAA,no
+KRME,RME,Griffiss International Airport,Rome,NY,43.2338,-75.407,504,1,11820,FAA,no
+KSWF,SWF,New York Stewart International Airport,Newburgh,NY,41.50421,-74.1089,491,2,11817,FAA,no
+KMER,MER,Castle Airport,Merced,CA,37.3805,-120.568,190,1,11802,FAA,no
+PAFA,FAI,Fairbanks International Airport,Fairbanks,AK,64.8151,-147.856,439,3,11800,FAA,no
+KNHK,NHK,Patuxent River Naval Air Station (Trapnell Field),Patuxent River,MD,38.286,-76.4118,39,3,11799,FAA,yes
+KGSB,GSB,Seymour Johnson Air Force Base,Goldsboro,NC,35.3394,-77.9606,109,1,11760,FAA,yes
+KPBG,PBG,Plattsburgh International Airport,Plattsburgh,NY,44.6509,-73.4681,234,1,11759,FAA,no
+KBAD,BAD,Barksdale Air Force Base,Bossier City,LA,32.5018,-93.6627,165,1,11758,FAA,yes
+KBYH,BYH,Arkansas International Airport,Blytheville,AR,35.9643,-89.944,254,1,11602,FAA,no
+KCEF,CEF,Westover Metropolitan Airport / Westover Air Reserve Base,Chicopee,MA,42.194,-72.5348,241,2,11597,FAA,no
+KSKF,SKF,Lackland Air Force Base,San Antonio,TX,29.3842,-98.5811,691,1,11550,FAA,yes
+KIAD,IAD,Washington Dulles International Airport,Dulles,VA,38.9445,-77.4558,312,4,11500,FAA,no
+KLBB,LBB,Lubbock Preston Smith International Airport,Lubbock,TX,33.6636,-101.823,3282,3,11500,FAA,no
+KPIT,PIT,Pittsburgh International Airport,Pittsburgh,PA,40.4915,-80.2329,1203,4,11500,FAA,no
+KISO,ISO,Kinston Regional Jetport At Stallings Field,Kinston,NC,35.3314,-77.6088,93,1,11498,FAA,no
+KPHX,PHX,Phoenix Sky Harbor International Airport,Phoenix,AZ,33.4353,-112.0059,1135,3,11489,FAA,no
+KWRI,WRI,Mc Guire Air Force Base,Wrightstown,NJ,40.0156,-74.5917,140,2,11451,FAA,yes
+KBGR,BGR,Bangor International Airport,Bangor,ME,44.80636,-68.82667,192,1,11440,FAA,no
+KMCF,MCF,MacDill Air Force Base,Tampa,FL,27.8493,-82.5212,14,1,11421,FAA,yes
+KSVN,SVN,Hunter Army Air Field,Savannah,GA,32.01,-81.1457,41,1,11375,FAA,yes
+KPSM,PSM,Portsmouth International Airport at Pease,Portsmouth,NH,43.0779,-70.8233,100,1,11322,FAA,no
+KADW,ADW,Joint Base Andrews,Camp Springs,MD,38.8108,-76.867,280,2,11301,FAA,yes
+KMHR,MHR,Sacramento Mather Airport,Sacramento,CA,38.55474,-121.29799,98,2,11301,FAA,no
+KHST,HST,Homestead Air Reserve Base,Homestead,FL,25.4886,-80.3836,6,1,11202,FAA,yes
+KIND,IND,Indianapolis International Airport,Indianapolis,IN,39.7173,-86.2944,796,3,11200,FAA,no
+KNID,,China Lake Naws (Armitage Field) Airport,China Lake,CA,35.6854,-117.692,2288,3,11199,FAA,no
+KAFW,AFW,Perot Field/Fort Worth Alliance Airport,Fort Worth,TX,32.99044,-97.31947,723,2,11125,FAA,no
+KMEM,MEM,Frederick W. Smith International Airport,Memphis,TN,35.04384,-89.97634,341,4,11120,FAA,no
+KNTD,NTD,Point Mugu Naval Air Station (Naval Base Ventura Co),Point Mugu,CA,34.1203,-119.121,13,2,11102,FAA,yes
+KTIK,TIK,Tinker Air Force Base,Oklahoma City,OK,35.4147,-97.3866,1291,2,11100,FAA,yes
+KBNA,BNA,Nashville International Airport,Nashville,TN,36.1245,-86.6782,599,4,11030,FAA,no
+KSTL,STL,St. Louis Lambert International Airport,St Louis,MO,38.7487,-90.37,617,4,11020,FAA,no
+KBKF,BFK,Buckley Space Force Base,Aurora,CO,39.7017,-104.752,5663,1,11006,FAA,yes
+KMSP,MSP,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field,Minneapolis,MN,44.88008,-93.22174,842,4,11006,FAA,no
+KGEG,GEG,Spokane International Airport,Spokane,WA,47.6199,-117.534,2385,2,11002,FAA,no
+KSFB,SFB,Orlando Sanford International Airport,Orlando,FL,28.77428,-81.23463,55,4,11002,FAA,no
+KTPA,TPA,Tampa International Airport,Tampa,FL,27.9755,-82.5332,26,3,11002,FAA,no
+KGSP,GSP,Greenville-Spartanburg International Airport,Greenville/Greer/Spartanburg,SC,34.8957,-82.2189,964,1,11001,FAA,no
+KRNO,RNO,Reno Tahoe International Airport,Reno,NV,39.4991,-119.768,4415,3,11001,FAA,no
+KSUU,SUU,Travis Air Force Base,Fairfield,CA,38.2627,-121.927,63,3,11001,FAA,yes
+KEWR,EWR,Newark Liberty International Airport,Newark,NJ,40.6894,-74.17055,18,3,11000,FAA,no
+KPDX,PDX,Portland International Airport,Portland,OR,45.5887,-122.598,31,3,11000,FAA,no
+KSJC,SJC,Mineta San Jose International Airport,San Jose,CA,37.36245,-121.92919,62,2,11000,FAA,no
+PHKO,KOA,Ellison Onizuka Kona International Airport at Keāhole,Kailua-Kona,HI,19.73878,-156.0456,50,1,11000,FAA,no
+KTUS,TUS,Tucson International Airport,Tucson,AZ,32.115,-110.93805,2643,2,10996,FAA,no
+KHOP,HOP,Campbell Army Airfield (Fort Campbell),Fort Campbell,KY,36.67415,-87.48974,571,2,10928,FAA,yes
+KDAY,DAY,James M. Cox Dayton International Airport,Dayton,OH,39.9024,-84.2194,1009,3,10901,FAA,no
+KBFL,BFL,Meadows Field,Bakersfield,CA,35.4336,-119.057,510,2,10849,FAA,no
+KMCI,MCI,Kansas City International Airport,Kansas City,MO,39.3017,-94.71389,1027,3,10801,FAA,no
+KILN,ILN,Wilmington Airpark,Wilmington,OH,39.4279,-83.7921,1077,2,10701,FAA,no
+KTOL,TOL,Eugene F. Kranz Toledo Express Airport,Toledo,OH,41.5868,-83.8078,684,2,10600,FAA,no
+KMCC,MCC,McClellan Airfield,Sacramento,CA,38.6676,-121.401,77,1,10599,FAA,no
+KDLH,DLH,Duluth International Airport,Duluth,MN,46.84187,-92.19875,1428,2,10591,FAA,no
+KOAK,OAK,Oakland San Francisco Bay Airport,Oakland,CA,37.72008,-122.22118,9,4,10520,FAA,no
+KBIL,BIL,Billings Logan International Airport,Billings,MT,45.80893,-108.54124,3662,3,10518,FAA,no
+KBWI,BWI,Baltimore/Washington International Thurgood Marshall Airport,Baltimore,MD,39.1754,-76.6683,143,3,10503,FAA,no
+KGTF,GTF,Great Falls International Airport,Great Falls,MT,47.482,-111.371,3680,2,10502,FAA,no
+KDAB,DAB,Daytona Beach International Airport,Daytona Beach,FL,29.18255,-81.05946,34,3,10500,FAA,no
+KPUB,PUB,Pueblo Memorial Airport,Pueblo,CO,38.2891,-104.497,4729,3,10498,FAA,no
+KIWA,AZA,Mesa Gateway Airport,Mesa,AZ,33.3078,-111.655,1384,3,10401,FAA,no
+KICT,ICT,Wichita Dwight D. Eisenhower National Airport,Wichita,KS,37.65031,-97.42858,1333,3,10302,FAA,no
+KLMT,LMT,Crater Lake-Klamath Regional Airport,Klamath Falls,OR,42.1561,-121.733,4095,2,10302,FAA,no
+KSCK,SCK,Stockton Metropolitan Airport,Stockton,CA,37.89328,-121.23808,33,2,10245,FAA,no
+KMLB,MLB,Melbourne Orlando International Airport,Melbourne,FL,28.10201,-80.64109,33,3,10181,FAA,no
+PACD,CDB,Cold Bay Airport,Cold Bay,AK,55.20787,-162.72503,100,2,10179,FAA,no
+KCPR,CPR,Casper-Natrona County International Airport,Casper,WY,42.90738,-106.46161,5344,2,10165,FAA,no
+KLSV,LSV,Nellis Air Force Base,Las Vegas,NV,36.2362,-115.034,1869,2,10120,FAA,yes
+KCMH,CMH,John Glenn Columbus International Airport,Columbus,OH,39.998,-82.8919,815,2,10114,FAA,no
+KTCM,TCM,McChord Air Force Base,Tacoma,WA,47.1377,-122.476,322,2,10108,FAA,yes
+KPAM,PAM,Tyndall Air Force Base,Panama City,FL,30.0696,-85.5754,17,2,10107,FAA,yes
+KMSY,MSY,Louis Armstrong New Orleans International Airport,New Orleans,LA,29.9934,-90.26467,3,2,10104,FAA,no
+KPIA,PIA,General Wayne A. Downing Peoria International Airport,Peoria,IL,40.66384,-89.69263,661,2,10104,FAA,no
+KBOS,BOS,Boston Logan International Airport,Boston,MA,42.36197,-71.0079,19,6,10083,FAA,no
+KSSC,SSC,Shaw Air Force Base,Sumter,SC,33.9727,-80.4706,241,2,10014,FAA,yes
+KMTC,MTC,Selfridge Air National Guard Base Airport,Mount Clemens,MI,42.61346,-82.83692,580,1,10010,FAA,yes
+KBFI,BFI,King County International Airport - Boeing Field,Seattle,WA,47.52704,-122.29995,22,2,10007,FAA,no
+KBTL,BTL,Battle Creek Executive Airport at Kellogg Field,Battle Creek,MI,42.3073,-85.2515,952,3,10004,FAA,no
+PASY,SYA,Eareckson Air Station,Shemya,AK,52.7123,174.114,98,1,10004,FAA,no
+KCVS,CVS,Cannon Air Force Base,Clovis,NM,34.3828,-103.322,4295,2,10003,FAA,yes
+KMEI,MEI,Key Field / Meridian Regional Airport,Meridian,MS,32.3326,-88.7519,298,2,10003,FAA,no
+KENV,ENV,Wendover Airport,Wendover,UT,40.7187,-114.031,4237,2,10002,FAA,no
+KLFI,LFI,Langley Air Force Base,Hampton,VA,37.0829,-76.3605,8,1,10002,FAA,yes
+KLSF,LSF,Lawson Army Air Field,Fort Benning,GA,32.33255,-84.988,227,1,10002,FAA,yes
+KMGE,MGE,Dobbins Air Reserve Base,Marietta,GA,33.9154,-84.5163,1068,2,10002,FAA,yes
+KMLI,MLI,Quad City International Airport,Moline,IL,41.4485,-90.5075,590,3,10002,FAA,no
+KRFD,RFD,Chicago Rockford International Airport,Chicago/Rockford,IL,42.1954,-89.0972,742,2,10002,FAA,no
+KRKS,RKS,Southwest Wyoming Regional Airport,Rock Springs,WY,41.5942,-109.065,6765,2,10002,FAA,no
+KACY,ACY,Atlantic City International Airport,Atlantic City,NJ,39.4562,-74.57751,75,2,10001,FAA,no
+KAPA,APA,Centennial Airport,Denver,CO,39.5701,-104.849,5885,3,10001,FAA,no
+KGRR,GRR,Gerald R. Ford International Airport,Grand Rapids,MI,42.8808,-85.5228,794,3,10001,FAA,no
+KGSO,GSO,Piedmont Triad International Airport,Greensboro,NC,36.09937,-79.93726,926,3,10001,FAA,no
+KMDT,MDT,Harrisburg International Airport,Harrisburg,PA,40.19284,-76.76233,310,1,10001,FAA,no
+KNQX,NQX,Naval Air Station Key West/Boca Chica Field,Key West,FL,24.5758,-81.6889,6,3,10001,FAA,yes
+KDJT,DJT,President Donald J. Trump International Airport,West Palm Beach,FL,26.6832,-80.0956,20,3,10001,FAA,no
+KBLV,BLV,Scott AFB/Midamerica Airport,Belleville,IL,38.5452,-89.8352,459,2,10000,FAA,no
+KBOI,BOI,Boise Air Terminal/Gowen Field,Boise,ID,43.5644,-116.223,2872,2,10000,FAA,no
+KCLT,CLT,Charlotte Douglas International Airport,Charlotte,NC,35.214,-80.9431,748,3,10000,FAA,no
+KECP,ECP,Northwest Florida Beaches International Airport,Panama City Beach,FL,30.35711,-85.79541,69,1,10000,FAA,no
+KGGG,GGG,East Texas Regional Airport,Longview,TX,32.384,-94.7115,366,2,10000,FAA,no
+KGTB,,Wheeler Sack Army Air Field,Fort Drum,NY,44.0556,-75.7195,690,3,10000,FAA,yes
+KHDN,HDN,Yampa Valley Airport,Hayden,CO,40.4812,-107.218,6606,1,10000,FAA,no
+KJAX,JAX,Jacksonville International Airport,Jacksonville,FL,30.49247,-81.68781,30,2,10000,FAA,no
+KLGB,LGB,Long Beach International Airport,Long Beach,CA,33.81652,-118.14989,60,3,10000,FAA,no
+KLUF,LUF,Luke Air Force Base,Glendale,AZ,33.535,-112.383,1084,2,10000,FAA,yes
+KMTJ,MTJ,Montrose Regional Airport,Montrose,CO,38.5098,-107.894,5758,2,10000,FAA,no
+KNBG,NBG,New Orleans NAS JRB/Alvin Callender Field,New Orleans,LA,29.8253,-90.035,2,2,10000,FAA,yes
+KPSP,PSP,Palm Springs International Airport,Palm Springs,CA,33.8297,-116.507,477,2,10000,FAA,no
+KRDU,RDU,Raleigh-Durham International Airport,Raleigh/Durham,NC,35.87866,-78.7873,435,3,10000,FAA,no
+KSBD,SBD,San Bernardino International Airport,San Bernardino,CA,34.09672,-117.2366,1159,1,10000,FAA,no
+KTUL,TUL,Tulsa International Airport,Tulsa,OK,36.19708,-95.88622,678,3,10000,FAA,no
+KTYS,TYS,McGhee Tyson Airport,Knoxville/Maryville,TN,35.811,-83.994,986,2,10000,FAA,no
+PAED,EDF,Elmendorf Air Force Base,Anchorage,AK,61.25171,-149.8071,213,2,10000,FAA,yes
+KXMR,,Cape Canaveral SFS Skid Strip,Cocoa Beach,FL,28.4676,-80.5666,10,1,9999,FAA,yes
+KGRK,GRK,Killeen Regional Airport / Robert Gray Army Airfield,Fort Cavazos,TX,31.0672,-97.8289,1015,1,9997,FAA,no
+KMKE,MKE,General Mitchell International Airport,Milwaukee,WI,42.9472,-87.8966,728,5,9990,FAA,no
+KCLE,CLE,Cleveland Hopkins International Airport,Cleveland,OH,41.4117,-81.8498,800,3,9953,FAA,no
+KIAG,IAG,Niagara Falls International Airport,Niagara Falls,NY,43.1073,-78.9462,592,2,9826,FAA,no
+PHTO,ITO,Hilo International Airport,Hilo,HI,19.72135,-155.04543,38,2,9803,FAA,no
+KOKC,OKC,OKC Will Rogers World Airport,Oklahoma City,OK,35.39339,-97.59825,1296,4,9802,FAA,no
+KPIE,PIE,St. Petersburg Clearwater International Airport,Pinellas Park,FL,27.9102,-82.6874,11,2,9730,FAA,no
+KBYS,BYS,Bicycle Lake Army Air Field,Fort Irwin/Barstow,CA,35.2805,-116.63,2350,2,9631,FAA,yes
+KBFM,BFM,Mobile Downtown Airport,Mobile,AL,30.6268,-88.0681,26,2,9618,FAA,no
+KHRT,,Hurlburt Field,Mary Esther,FL,30.4278,-86.6893,36,1,9600,FAA,yes
+KFAT,FAT,Fresno Yosemite International Airport,Fresno,CA,36.77577,-119.71802,336,2,9539,FAA,no
+KBDL,BDL,Bradley International Airport,Hartford,CT,41.93856,-72.68802,173,2,9510,FAA,no
+KMYR,MYR,Myrtle Beach International Airport,Myrtle Beach,SC,33.6797,-78.9283,25,1,9503,FAA,no
+KNJK,NJK,El Centro NAF Airport (Vraciu Field),El Centro,CA,32.8292,-115.672,-42,2,9503,FAA,no
+KOMA,OMA,Eppley Airfield,Omaha,NE,41.3032,-95.8941,984,3,9502,FAA,no
+KMAF,MAF,Midland International Air and Space Port,Midland,TX,31.9425,-102.202,2872,4,9501,FAA,no
+KMSO,MSO,Missoula Montana Airport,Missoula,MT,46.91582,-114.09111,3206,2,9501,FAA,no
+KSRQ,SRQ,Sarasota Bradenton International Airport,Sarasota/Bradenton,FL,27.39463,-82.55436,30,2,9500,FAA,no
+KSAN,SAN,San Diego International Airport,San Diego,CA,32.7336,-117.19,17,1,9401,FAA,no
+KGUC,GUC,Gunnison Crested Butte Regional Airport,Gunnison,CO,38.53467,-106.93457,7680,2,9400,FAA,no
+KHRL,HRL,Valley International Airport,Harlingen,TX,26.2285,-97.6544,36,3,9400,FAA,no
+KAEX,AEX,Alexandria International Airport,Alexandria,LA,31.32583,-92.5467,88,2,9352,FAA,no
+KSAV,SAV,Savannah Hilton Head International Airport,Savannah,GA,32.12659,-81.19998,50,2,9351,FAA,no
+KGJT,GJT,Grand Junction Regional Airport,Grand Junction,CO,39.12666,-108.52939,4861,2,9339,FAA,no
+KFSM,FSM,Fort Smith Regional Airport,Fort Smith,AR,35.3366,-94.3674,469,2,9318,FAA,no
+KSGU,SGU,St George Regional Airport,St George,UT,37.03639,-113.51031,2884,1,9300,FAA,no
+KVAD,VAD,Moody Air Force Base,Valdosta,GA,30.9678,-83.193,233,2,9300,FAA,yes
+KCYS,CYS,Cheyenne Regional Jerry Olson Field,Cheyenne,WY,41.1557,-104.812,6160,2,9270,FAA,no
+KMHT,MHT,Manchester-Boston Regional Airport,Manchester,NH,42.9326,-71.4357,266,2,9250,FAA,no
+KEND,END,Vance Air Force Base,Enid,OK,36.3392,-97.9165,1307,3,9217,FAA,yes
+KALM,ALM,Alamogordo White Sands Regional Airport,Alamogordo,NM,32.83782,-105.99315,4200,2,9207,FAA,no
+KAIA,AIA,Alliance Municipal Airport,Alliance,NE,42.05254,-102.80397,3931,3,9203,FAA,no
+KDRO,DRO,Durango La Plata County Airport,Durango,CO,37.1515,-107.754,6689,1,9201,FAA,no
+KNUQ,NUQ,Moffett Federal Airfield,Mountain View,CA,37.4161,-122.049,37,2,9197,FAA,no
+KVCT,VCT,Victoria Regional Airport,Victoria,TX,28.8526,-96.9185,115,2,9111,FAA,no
+KSAW,MQT,Marquette/Sawyer International Airport,Gwinn,MI,46.3515,-87.39588,1204,1,9072,FAA,no
+KPIH,PIH,Pocatello Regional Airport,Pocatello,ID,42.9098,-112.596,4452,2,9059,FAA,no
+KRST,RST,Rochester International Airport,Rochester,MN,43.9083,-92.5,1317,2,9034,FAA,no
+KHUF,HUF,"Terre Haute Regional Airport, Hulman Field",Terre Haute,IN,39.4515,-87.3076,589,2,9021,FAA,no
+KLGU,LGU,Logan-Cache Airport,Logan,UT,41.7912,-111.852,4457,2,9020,FAA,no
+KMGM,MGM,Montgomery Regional (Dannelly Field) Airport,Montgomery,AL,32.3006,-86.394,221,2,9020,FAA,no
+KSYR,SYR,Syracuse Hancock International Airport,Syracuse,NY,43.1112,-76.1063,421,2,9013,FAA,no
+KMMT,MMT,Mc Entire Joint National Guard Base,Eastover,SC,33.9208,-80.8013,254,3,9012,FAA,no
+KPAE,PAE,Seattle Paine Field International Airport,Everett,WA,47.9063,-122.282,607,2,9010,FAA,no
+KSGH,SGH,Springfield-Beckley Municipal Airport,Springfield,OH,39.8403,-83.8402,1051,2,9010,FAA,no
+KCOF,COF,Patrick Space Force Base,Cocoa Beach,FL,28.2349,-80.6101,8,2,9008,FAA,yes
+KGPI,FCA,Glacier Park International Airport,Kalispell,MT,48.3105,-114.256,2977,2,9007,FAA,no
+KMSN,MSN,Dane County Regional Truax Field,Madison,WI,43.1399,-89.3375,887,3,9006,FAA,no
+KDSM,DSM,Des Moines International Airport,Des Moines,IA,41.53403,-93.65672,958,2,9004,FAA,no
+KNIP,NIP,Jacksonville Naval Air Station (Towers Field),Jacksonville,FL,30.2358,-81.6806,22,2,9003,FAA,yes
+KRIC,RIC,Richmond International Airport,Richmond,VA,37.5052,-77.3197,168,2,9003,FAA,no
+KYNG,YNG,Youngstown Warren Regional Airport,Youngstown/Warren,OH,41.2607,-80.6791,1192,3,9003,FAA,no
+KGPT,GPT,Gulfport Biloxi International Airport,Gulfport,MS,30.40558,-89.06984,28,2,9002,FAA,no
+KIDA,IDA,Idaho Falls Regional Airport,Idaho Falls,ID,43.5146,-112.071,4744,2,9002,FAA,no
+KSUX,SUX,Sioux Gateway Airport / Brigadier General Bud Day Field,Sioux City,IA,42.3976,-96.38224,1098,2,9002,FAA,no
+KAPN,APN,Alpena County Regional Airport,Alpena,MI,45.0781,-83.5603,690,2,9001,FAA,no
+KCHS,CHS,Charleston International Airport,Charleston,SC,32.89616,-80.03815,46,2,9001,FAA,no
+KEFD,EFD,Ellington Airport,Houston,TX,29.6073,-95.1588,32,3,9001,FAA,no
+KFAR,FAR,Hector International Airport,Fargo,ND,46.9207,-96.8158,901,3,9001,FAA,no
+KMFD,MFD,Mansfield Lahm Regional Airport,Mansfield,OH,40.8214,-82.5166,1297,2,9001,FAA,no
+KORF,ORF,Norfolk International Airport,Norfolk,VA,36.89534,-76.201,26,1,9001,FAA,no
+KBAF,BAF,Westfield-Barnes Regional Airport,Westfield,MA,42.1578,-72.7156,270,2,9000,FAA,no
+KBJC,BJC,Rocky Mountain Metropolitan Airport,Denver,CO,39.9088,-105.117,5673,3,9000,FAA,no
+KBTM,BTM,Bert Mooney Airport,Butte,MT,45.9548,-112.497,5550,2,9000,FAA,no
+KEGE,EGE,Eagle County Regional Airport,Eagle,CO,39.6426,-106.918,6547,1,9000,FAA,no
+KFLL,FLL,Fort Lauderdale Hollywood International Airport,Fort Lauderdale,FL,26.0726,-80.1527,65,2,9000,FAA,no
+KFSD,FSD,Sioux Falls Regional Airport,Sioux Falls,SD,43.58546,-96.74115,1430,3,9000,FAA,no
+KGYI,PNX,North Texas Regional Airport Perrin Field,Denison,TX,33.7141,-96.6737,749,2,9000,FAA,no
+KHLN,HLN,Helena Regional Airport,Helena,MT,46.6068,-111.983,3877,4,9000,FAA,no
+KVOK,VOK,Volk Field,Camp Douglas,WI,43.939,-90.2534,912,1,9000,FAA,yes
+PABI,BIG,Allen Army Airfield,Delta Junction Ft Greely,AK,63.9945,-145.722,1291,3,9000,FAA,yes
+KGCN,GCN,Grand Canyon National Park Airport,Grand Canyon - Tusayan,AZ,35.9524,-112.147,6609,1,8999,FAA,no
+KBZN,BZN,Bozeman Yellowstone International Airport,Bozeman,MT,45.77885,-111.15371,4473,4,8994,FAA,no
+KNKT,,Cherry Point MCAS / Cunningham Field/,Cherry Point,NC,34.9009,-76.8807,29,4,8978,FAA,yes
+KPNA,PWY,Ralph Wenz Field,Pinedale,WY,42.7955,-109.807,7096,1,8900,FAA,no
+PAKN,AKN,King Salmon Airport,King Salmon,AK,58.67784,-156.65196,73,2,8900,FAA,no
+KGYY,GYY,Gary/Chicago International Airport,Gary,IN,41.61709,-87.41321,597,2,8859,FAA,no
+PAJN,JNU,Juneau International Airport,Juneau,AK,58.35493,-134.57442,25,1,8857,FAA,no
+KDLF,DLF,Laughlin Air Force Base,Del Rio,TX,29.3595,-100.778,1082,3,8852,FAA,yes
+KBUF,BUF,Buffalo Niagara International Airport,Buffalo,NY,42.9405,-78.7322,727,2,8829,FAA,no
+KMRB,MRB,Eastern WV Regional Airport/Shepherd Field,Martinsburg,WV,39.4019,-77.9846,565,1,8815,FAA,no
+KXNA,XNA,Northwest Arkansas National Airport,Fayetteville/Springdale/Rogers,AR,36.2819,-94.3068,1288,2,8801,FAA,no
+KDAL,DAL,Dallas Love Field,Dallas,TX,32.84478,-96.84765,487,2,8800,FAA,no
+KFLG,FLG,Flagstaff Pulliam Airport,Flagstaff,AZ,35.13976,-111.66983,7015,1,8800,FAA,no
+KMFR,MFR,Rogue Valley International-Medford Airport,Medford,OR,42.3742,-122.873,1335,1,8800,FAA,no
+KBIS,BIS,Bismarck Municipal Airport,Bismarck,ND,46.77273,-100.74687,1661,2,8794,FAA,no
+KLRD,LRD,Laredo International Airport,Laredo,TX,27.5438,-99.4616,508,3,8743,FAA,no
+KLSE,LSE,La Crosse Regional Airport,La Crosse,WI,43.879,-91.2567,655,3,8742,FAA,no
+KTWF,TWF,Joslin Field Magic Valley Regional Airport,Twin Falls,ID,42.4818,-114.488,4153,2,8704,FAA,no
+KRAP,RAP,Rapid City Regional Airport,Rapid City,SD,44.0453,-103.057,3204,2,8701,FAA,no
+KGRB,GRB,Austin Straubel International Airport,Green Bay,WI,44.48346,-88.1308,695,2,8700,FAA,no
+KPVD,PVD,Rhode Island T. F. Green International Airport,Providence/Warwick,RI,41.72504,-71.42567,54,2,8700,FAA,no
+KCDC,CDC,Cedar City Regional Airport,Cedar City,UT,37.701,-113.099,5622,2,8653,FAA,no
+KSMF,SMF,Sacramento International Airport,Sacramento,CA,38.6954,-121.591,27,2,8605,FAA,no
+KPVU,PVU,Provo Municipal Airport,Provo,UT,40.21889,-111.72244,4497,2,8603,FAA,no
+KCAE,CAE,Columbia Metropolitan Airport,Columbia,SC,33.93817,-81.12302,236,2,8601,FAA,no
+KCID,CID,The Eastern Iowa Airport,Cedar Rapids,IA,41.8847,-91.7108,869,2,8600,FAA,no
+KSKX,TSM,Taos Regional Airport,Taos,NM,36.45249,-105.67749,7095,2,8600,FAA,no
+KLAW,LAW,Lawton Fort Sill Regional Airport,Lawton,OK,34.5677,-98.4166,1110,1,8599,FAA,no
+PAFB,FBK,Ladd Army Airfield,Fairbanks,AK,64.8375,-147.614,454,1,8575,FAA,yes
+KTVL,TVL,Lake Tahoe Airport,South Lake Tahoe,CA,38.8939,-119.995,6268,1,8541,FAA,no
+KALS,ALS,San Luis Valley Regional Airport/Bergman Field,Alamosa,CO,37.4349,-105.867,7540,1,8521,FAA,no
+KLAN,LAN,Capital Region International Airport,Lansing,MI,42.77758,-84.58572,860,3,8506,FAA,no
+KSAT,SAT,San Antonio International Airport,San Antonio,TX,29.5337,-98.4698,809,3,8505,FAA,no
+KLAR,LAR,Laramie Regional Airport,Laramie,WY,41.3121,-105.675,7284,2,8503,FAA,no
+KMOB,MOB,Mobile Regional Airport,Mobile,AL,30.6912,-88.2428,219,2,8502,FAA,no
+KIFP,IFP,Laughlin Bullhead International Airport,Bullhead City,AZ,35.15473,-114.55932,707,1,8501,FAA,no
+KALB,ALB,Albany International Airport,Albany,NY,42.7483,-73.8017,285,2,8500,FAA,no
+KDHN,DHN,Dothan Regional Airport,Dothan,AL,31.3213,-85.4496,401,2,8500,FAA,no
+KFNL,FNL,Northern Colorado Regional Airport,Loveland,CO,40.44969,-105.01127,5020,2,8500,FAA,no
+KJAN,JAN,Jackson-Medgar Wiley Evers International Airport,Jackson,MS,32.3112,-90.0759,346,2,8500,FAA,no
+KLAL,LAL,Lakeland Linder International Airport,Lakeland,FL,27.98927,-82.02071,142,3,8500,FAA,no
+KTRM,TRM,Jacqueline Cochran Regional Airport,Palm Springs,CA,33.6267,-116.16,-114,2,8500,FAA,no
+KDEC,DEC,Decatur Airport,Decatur,IL,39.8346,-88.8657,682,3,8496,FAA,no
+KERI,ERI,Erie International Tom Ridge Field,Erie,PA,42.08313,-80.17387,732,2,8420,FAA,no
+KSBN,SBN,South Bend International Airport,South Bend,IN,41.7083,-86.31692,798,3,8412,FAA,no
+KWYS,WYS,Yellowstone Airport,West Yellowstone,MT,44.6884,-111.118,6649,1,8400,FAA,no
+KALO,ALO,Waterloo Regional Airport,Waterloo,IA,42.5571,-92.4003,873,2,8399,FAA,no
+KNGU,NGU,Norfolk Naval Station (Chambers Field),Norfolk,VA,36.9376,-76.2893,15,1,8370,FAA,yes
+KSAF,SAF,Santa Fe Municipal Airport,Santa Fe,NM,35.6171,-106.089,6349,3,8366,FAA,no
+PHJR,JRF,Kalaeloa Airport,Kapolei,HI,21.3074,-158.07001,32,3,8365,FAA,no
+KRND,RND,Randolph Air Force Base,Universal City,TX,29.5297,-98.2789,761,2,8352,FAA,yes
+KSHV,SHV,Shreveport Regional Airport,Shreveport,LA,32.44475,-93.82674,258,2,8348,FAA,no
+KTYR,TYR,Tyler Pounds Regional Airport,Tyler,TX,32.3541,-95.4024,544,3,8334,FAA,no
+KBTV,BTV,Patrick Leahy Burlington International Airport,Burlington,VT,44.4719,-73.1533,335,2,8319,FAA,no
+KSHR,SHR,Sheridan County Airport,Sheridan,WY,44.7692,-106.98,4021,2,8301,FAA,no
+KBFF,BFF,Western Neb. Rgnl/William B. Heilig Airport,Scottsbluff,NE,41.874,-103.596,3967,2,8279,FAA,no
+KLIT,LIT,Bill & Hillary Clinton National Airport/Adams Field,Little Rock,AR,34.72922,-92.22359,266,3,8273,FAA,no
+KCOD,COD,Yellowstone Regional Airport,Cody,WY,44.5202,-109.024,5102,1,8268,FAA,no
+KSDL,SCF,Scottsdale Airport,Scottsdale,AZ,33.6229,-111.911,1510,1,8249,FAA,no
+KLBE,LBE,Arnold Palmer Regional Airport,Latrobe,PA,40.2759,-79.4048,1199,1,8222,FAA,no
+KCAK,CAK,Akron Canton Regional Airport,Akron,OH,40.9161,-81.4422,1226,2,8204,FAA,no
+KRIW,RIW,Central Wyoming Regional Airport,Riverton,WY,43.0642,-108.46,5516,2,8204,FAA,no
+KLVS,LVS,Las Vegas Municipal Airport,Las Vegas,NM,35.6542,-105.142,6877,2,8199,FAA,no
+KDVT,DVT,Phoenix Deer Valley Airport,Phoenix,AZ,33.6883,-112.083,1478,2,8196,FAA,no
+KSRR,RUI,Sierra Blanca Regional Airport,Alto,NM,33.4628,-105.535,6814,2,8120,FAA,no
+KOGD,OGD,Ogden Hinckley Airport,Ogden,UT,41.1959,-112.012,4472,2,8107,FAA,no
+KCMI,CMI,University of Illinois Willard Airport,Savoy,IL,40.03982,-88.27625,755,3,8101,FAA,no
+KEAU,EAU,Chippewa Valley Regional Airport,Eau Claire,WI,44.8658,-91.4843,913,2,8101,FAA,no
+KALN,ALN,St Louis Regional Airport,Alton/St Louis,IL,38.8903,-90.046,544,2,8099,FAA,no
+KSTJ,STJ,Rosecrans Memorial Airport,St Joseph,MO,39.7719,-94.9097,826,2,8061,FAA,no
+KSJT,SJT,San Angelo Regional Mathis Field,San Angelo,TX,31.3577,-100.496,1919,3,8054,FAA,no
+KMQY,MQY,Smyrna Airport,Smyrna,TN,36.009,-86.5201,543,2,8038,FAA,no
+KEGI,EGI,Duke Field,Crestview,FL,30.6504,-86.5229,195,1,8025,FAA,yes
+KEVV,EVV,Evansville Regional Airport,Evansville,IN,38.037,-87.5324,422,3,8021,FAA,no
+KDMN,DMN,Deming Municipal Airport,Deming,NM,32.2623,-107.721,4314,2,8018,FAA,no
+KILM,ILM,Wilmington International Airport,Wilmington,NC,34.27235,-77.90512,32,2,8016,FAA,no
+KNXP,,Twentynine Palms Strategic Expeditionary Landing Field,Twentynine Palms,CA,34.2962,-116.162,2051,1,8015,FAA,yes
+KMWA,MWA,Veterans Airport of Southern Illinois,Marion,IL,37.75121,-89.01657,472,2,8012,FAA,no
+KEUG,EUG,Eugene Airport,Eugene,OR,44.1246,-123.212,374,2,8009,FAA,no
+KMXF,MXF,Maxwell Air Force Base,Montgomery,AL,32.3829,-86.3658,171,2,8008,FAA,yes
+KASE,ASE,Aspen-Pitkin County Airport (Sardy Field),Aspen,CO,39.2232,-106.869,7838,1,8006,FAA,no
+KCEW,CEW,Bob Sikes Airport,Crestview,FL,30.7788,-86.5221,214,1,8006,FAA,no
+KSMX,SMX,Santa Maria Public Airport Captain G Allan Hancock Field,Santa Maria,CA,34.8989,-120.457,261,2,8004,FAA,no
+KATW,ATW,Appleton International Airport,Appleton,WI,44.25852,-88.519,918,2,8003,FAA,no
+KGTR,GTR,Golden Triangle Regional Airport,Columbus/W Point/Starkville,MS,33.4503,-88.5914,264,1,8003,FAA,no
+KNMM,,Naval Air Station Meridian / McCain Field,Lauderdale,MS,32.5531,-88.55406,316,3,8003,FAA,yes
+KPHF,PHF,Newport News Williamsburg International Airport,Newport News,VA,37.1319,-76.493,42,2,8003,FAA,no
+KVLD,VLD,Valdosta Regional Airport,Valdosta,GA,30.7825,-83.2767,203,2,8003,FAA,no
+KARA,ARA,Acadiana Regional Airport,New Iberia,LA,30.0378,-91.8839,24,1,8002,FAA,no
+KAVL,AVL,Asheville Regional Airport,Asheville,NC,35.43549,-82.54185,2164,1,8002,FAA,no
+KMBS,MBS,MBS International Airport,Freeland,MI,43.53318,-84.0831,668,2,8002,FAA,no
+KOPF,OPF,Miami-Opa Locka Executive Airport,Miami,FL,25.907,-80.2784,8,3,8002,FAA,no
+KOSH,OSH,Wittman Regional Airport,Oshkosh,WI,43.9844,-88.557,808,4,8002,FAA,no
+KAGS,AGS,Augusta Regional At Bush Field,Augusta,GA,33.3699,-81.9645,146,2,8001,FAA,no
+KBQK,BQK,Brunswick Golden Isles Airport,Brunswick,GA,31.2588,-81.4665,26,1,8001,FAA,no
+KELM,ELM,Elmira Corning Regional Airport,Elmira/Corning,NY,42.1599,-76.8916,955,3,8001,FAA,no
+KGLH,GLH,Mid Delta Regional Airport,Greenville,MS,33.4829,-90.9856,131,2,8001,FAA,no
+KLBF,LBF,North Platte Regional Airport Lee Bird Field,North Platte,NE,41.1262,-100.684,2777,2,8001,FAA,no
+KNGP,NGP,Naval Air Station Corpus Christi Truax Field,Corpus Christi,TX,27.6926,-97.2911,18,4,8001,FAA,yes
+KNPA,NPA,Naval Air Station Pensacola Forrest Sherman Field,Pensacola,FL,30.3527,-87.3186,28,3,8001,FAA,yes
+KNQA,NQA,Millington-Memphis Airport,Millington,TN,35.3567,-89.8703,322,1,8001,FAA,no
+KNRB,NRB,Naval Station Mayport / Admiral David L McDonald Field,Jacksonville,FL,30.3911,-81.4247,15,1,8001,FAA,yes
+KNUW,NUW,Whidbey Island Naval Air Station (Ault Field),Oak Harbor,WA,48.3518,-122.656,47,2,8001,FAA,yes
+KNZY,NZY,North Island Naval Air Station-Halsey Field,San Diego,CA,32.6992,-117.215,26,2,8001,FAA,yes
+KROC,ROC,Frederick Douglass Greater Rochester International Airport,Rochester,NY,43.1189,-77.6724,559,3,8001,FAA,no
+KSGJ,UST,Northeast Florida Regional Airport,St Augustine,FL,29.9592,-81.3398,10,3,8001,FAA,no
+KSPI,SPI,Abraham Lincoln Capital Airport,Springfield,IL,39.8441,-89.6779,598,2,8001,FAA,no
+KVNY,VNY,Van Nuys Airport,Van Nuys,CA,34.2098,-118.49,802,2,8001,FAA,no
+KBMI,BMI,Central Illinois Regional Airport at Bloomington-Normal,Bloomington/Normal,IL,40.4771,-88.9159,871,2,8000,FAA,no
+KBXM,NHZ,Brunswick Executive Airport,Brunswick,ME,43.8922,-69.9386,75,2,8000,FAA,no
+KHII,HII,Lake Havasu City Airport,Lake Havasu City,AZ,34.57051,-114.35774,783,1,8000,FAA,no
+KHOB,HOB,Lea County Regional Airport,Hobbs,NM,32.6875,-103.217,3661,3,8000,FAA,no
+KLFT,LFT,Lafayette Regional Airport,Lafayette,LA,30.2053,-91.9876,41,3,8000,FAA,no
+KNQI,NQI,Kingsville Naval Air Station,Kingsville,TX,27.5072,-97.8097,50,4,8000,FAA,yes
+KOWB,OWB,Owensboro Daviess County Airport,Owensboro,KY,37.7401,-87.1668,407,2,8000,FAA,no
+KSGF,SGF,Springfield Branson National Airport,Springfield,MO,37.24505,-93.3886,1268,2,8000,FAA,no
+KSGR,SGR,Sugar Land Regional Airport,Houston,TX,29.6223,-95.6565,81,1,8000,FAA,no
+KTLH,TLH,Tallahassee International Airport,Tallahassee,FL,30.40121,-84.35433,83,2,8000,FAA,no
+KTRI,TRI,Tri-Cities Regional TN/VA Airport,Blountville,TN,36.4752,-82.4074,1519,2,8000,FAA,no
+KSLI,,Los Alamitos Army Air Field,Los Alamitos,CA,33.79086,-118.05034,36,2,7999,FAA,yes
+KAPG,APG,Phillips Army Air Field,Aberdeen,MD,39.4662,-76.1688,44,1,7998,FAA,yes
+KSDM,SDM,Brown Field Municipal Airport,San Diego,CA,32.57264,-116.98002,526,2,7972,FAA,no
+PAEN,ENA,Kenai Municipal Airport,Kenai,AK,60.57095,-151.24517,100,2,7855,FAA,no
+KCNM,CNM,Cavern City Air Terminal,Carlsbad,NM,32.3375,-104.263,3295,4,7854,FAA,no
+KFNT,FNT,Bishop International Airport,Flint,MI,42.96929,-83.74335,782,2,7852,FAA,no
+KCKB,CKB,North Central West Virginia Airport,Bridgeport,WV,39.2966,-80.2281,1224,1,7800,FAA,no
+PADK,ADK,Adak Airport,Adak,AK,51.88356,-176.64278,20,1,7790,FAA,no
+PHNG,NGF,Kaneohe Bay MCAS (Marion E. Carl Field) Airport,Kaneohe,HI,21.4505,-157.768,23,1,7771,FAA,yes
+PAYA,YAK,Yakutat Airport,Yakutat,AK,59.50872,-139.66044,40,2,7732,FAA,no
+KCWA,CWA,Central Wisconsin Airport,Mosinee,WI,44.77745,-89.67024,1277,2,7724,FAA,no
+KFAY,FAY,Fayetteville Regional Airport - Grannis Field,Fayetteville,NC,34.9912,-78.8803,189,2,7709,FAA,no
+KPSC,PSC,Tri Cities Airport,Pasco,WA,46.2647,-119.119,410,3,7707,FAA,no
+KMOT,MOT,Minot International Airport,Minot,ND,48.25801,-101.27912,1716,2,7700,FAA,no
+KBIX,BIX,Keesler Air Force Base,Biloxi,MS,30.4104,-88.9244,33,1,7630,FAA,yes
+KPRC,PRC,Prescott Regional Airport - Ernest A. Love Field,Prescott,AZ,34.6535,-112.41988,5045,3,7619,FAA,no
+KYKM,YKM,Yakima Air Terminal McAllister Field,Yakima,WA,46.5682,-120.544,1099,2,7604,FAA,no
+KHOU,HOU,William P. Hobby Airport,Houston,TX,29.64534,-95.27681,46,3,7602,FAA,no
+KSBY,SBY,Salisbury Ocean City Wicomico Regional Airport,Salisbury,MD,38.3405,-75.5103,54,2,7600,FAA,no
+KABE,ABE,Lehigh Valley International Airport,Allentown/Bethlehem,PA,40.65177,-75.4428,394,2,7599,FAA,no
+KDPA,DPA,Dupage Airport,Chicago/West Chicago,IL,41.9078,-88.2486,758,4,7571,FAA,no
+KSUN,SUN,Friedman Memorial Airport,Hailey,ID,43.5044,-114.296,5320,1,7550,FAA,no
+KYIP,YIP,Willow Run Airport,Detroit,MI,42.2379,-83.5304,716,2,7543,FAA,no
+PADQ,ADQ,Kodiak Airport,Kodiak,AK,57.75,-152.494,79,3,7534,FAA,no
+KDRA,DRA,Desert Rock Airport,Mercury,NV,36.6194,-116.033,3314,1,7515,OurAirports,no
+KCRP,CRP,Corpus Christi International Airport,Corpus Christi,TX,27.7704,-97.5012,46,2,7510,FAA,no
+KFST,FST,Fort Stockton Pecos County Airport,Fort Stockton,TX,30.9157,-102.916,3011,5,7508,FAA,no
+KLRU,LRU,Las Cruces International Airport,Las Cruces,NM,32.2894,-106.922,4457,3,7506,FAA,no
+KGNV,GNV,Gainesville Regional Airport,Gainesville,FL,29.6901,-82.2718,152,2,7504,FAA,no
+KMLU,MLU,Monroe Regional Airport,Monroe,LA,32.5109,-92.0377,79,2,7504,FAA,no
+KXWA,XWA,Williston Basin International Airport,Williston,ND,48.26086,-103.75116,2356,2,7503,FAA,no
+KAVP,AVP,Wilkes-Barre/Scranton International Airport,Wilkes-Barre/Scranton,PA,41.33706,-75.72423,962,2,7502,FAA,no
+KFTW,FTW,Fort Worth Meacham International Airport,Fort Worth,TX,32.81992,-97.36082,710,2,7502,FAA,no
+KCXO,CXO,Conroe-North Houston Regional Airport,Houston,TX,30.3518,-95.4145,245,2,7501,FAA,no
+KGCC,GCC,Northeast Wyoming Regional Airport,Gillette,WY,44.3489,-105.539,4365,2,7501,FAA,no
+KPOB,POB,Pope Field,Fort Bragg,NC,35.1709,-79.0145,218,2,7501,FAA,yes
+KBTR,BTR,Baton Rouge Metropolitan Airport,Baton Rouge,LA,30.5332,-91.1496,70,2,7500,FAA,no
+KSTC,STC,Saint Cloud Regional Airport,Saint Cloud,MN,45.5466,-94.0599,1030,2,7500,FAA,no
+PACV,CDV,Merle K (Mudhole) Smith Airport,Cordova,AK,60.4918,-145.478,53,2,7500,FAA,no
+PAKT,KTN,Ketchikan International Airport,Ketchikan,AK,55.3556,-131.714,92,1,7500,FAA,no
+KINW,INW,Winslow Lindbergh Regional Airport,Winslow,AZ,35.0219,-110.723,4941,2,7499,FAA,no
+KBIH,BIH,Eastern Sierra Regional Airport,Bishop,CA,37.3731,-118.364,4124,3,7498,FAA,no
+PANT,ANN,Annette Island Airport,Metlakatla,AK,55.03766,-131.57261,119,2,7493,FAA,no
+KSUS,SUS,Spirit of St Louis Airport,St Louis,MO,38.6621,-90.652,463,2,7486,FAA,no
+KEKO,EKO,Elko Regional Airport,Elko,NV,40.8249,-115.792,5140,2,7454,FAA,no
+KPQI,PQI,Presque Isle International Airport,Presque Isle,ME,46.689,-68.0448,534,2,7441,FAA,no
+KJQF,USA,Concord-Padgett Regional Airport,Concord,NC,35.3878,-80.7091,704,1,7402,FAA,no
+KCOU,COU,Columbia Regional Airport,Columbia,MO,38.8181,-92.2196,889,2,7401,FAA,no
+KSWO,SWO,Stillwater Regional Airport,Stillwater,OK,36.16213,-97.08558,1000,2,7401,FAA,no
+KCHA,CHA,Chattanooga Metropolitan Airport (Lovell Field),Chattanooga,TN,35.0353,-85.2038,682,2,7400,FAA,no
+KCOE,COE,Coeur D'Alene Airport - Pappy Boyington Field,Coeur d'Alene,ID,47.7743,-116.82,2320,2,7400,FAA,no
+KINL,INL,Falls International Airport,International Falls,MN,48.5662,-93.4031,1184,2,7400,FAA,no
+KMHK,MHK,Manhattan Regional Airport,Manhattan,KS,39.141,-96.6708,1066,2,7400,FAA,no
+KBRO,BRO,Brownsville South Padre Island International Airport,Brownsville,TX,25.90724,-97.42524,22,2,7399,FAA,no
+KAEG,,Double Eagle II Airport,Albuquerque,NM,35.1452,-106.795,5837,2,7398,FAA,no
+KBCE,BCE,Bryce Canyon Airport,Bryce Canyon,UT,37.7064,-112.145,7590,1,7395,FAA,no
+KCNY,CNY,Canyonlands Regional Airport,Moab,UT,38.755,-109.755,4579,2,7360,FAA,no
+KGFK,GFK,Grand Forks International Airport,Grand Forks,ND,47.9493,-97.1761,845,4,7351,FAA,no
+KTIX,TIX,Space Coast Regional Airport,Titusville,FL,28.5148,-80.7992,34,2,7319,FAA,no
+KVRB,VRB,Vero Beach Regional Airport,Vero Beach,FL,27.6556,-80.4179,24,3,7314,FAA,no
+KGUP,GUP,Gallup Municipal Airport,Gallup,NM,35.51165,-108.78817,6473,1,7312,FAA,no
+KBGM,BGM,Greater Binghamton/Edwin A Link field,Binghamton,NY,42.2087,-75.9798,1636,2,7305,FAA,no
+KDIK,DIK,Dickinson Theodore Roosevelt Regional Airport,Dickinson,ND,46.79753,-102.80191,2592,2,7301,FAA,no
+KEVW,EVW,Evanston-Uinta County Airport-Burns Field,Evanston,WY,41.2748,-111.035,7143,1,7300,FAA,no
+KHUA,HUA,Redstone Army Air Field,Redstone Arsnl Huntsville,AL,34.6787,-86.6848,685,1,7300,FAA,yes
+KGCK,GCK,Garden City Regional Airport,Garden City,KS,37.9275,-100.724,2891,2,7299,FAA,no
+KILG,ILG,Wilmington Airport,Wilmington,DE,39.6787,-75.6065,80,3,7275,FAA,no
+KPKB,PKB,Mid Ohio Valley Regional Airport,Parkersburg (Williamstown),WV,39.3451,-81.4392,858,2,7240,FAA,no
+KECG,ECG,Elizabeth City Regional Airport & Coast Guard Air Station,Elizabeth City,NC,36.2606,-76.1746,11,2,7219,FAA,no
+KABI,ABI,Abilene Regional Airport,Abilene,TX,32.4113,-99.6819,1791,2,7208,FAA,no
+KCEZ,CEZ,Cortez Municipal Airport,Cortez,CO,37.303,-108.628,5918,1,7205,FAA,no
+KADS,ADS,Addison Airport,Dallas,TX,32.9686,-96.8364,644,1,7203,FAA,no
+KCIU,CIU,Chippewa County International Airport,Kincheloe,MI,46.24204,-84.46208,799,2,7203,FAA,no
+KSOW,SOW,Show Low Regional Airport,Show Low,AZ,34.26406,-110.00709,6416,2,7202,FAA,no
+KTCS,TCS,Truth or Consequences Municipal Airport,Truth or Consequences,NM,33.2369,-107.272,4862,5,7202,FAA,no
+KHON,HON,Huron Regional Airport,Huron,SD,44.3852,-98.2285,1289,2,7201,FAA,no
+KPNC,PNC,Ponca City Regional Airport,Ponca City,OK,36.732,-97.0998,1009,1,7201,FAA,no
+KWJF,WJF,General William J Fox Airfield,Lancaster,CA,34.7411,-118.219,2351,1,7201,FAA,no
+KCVN,CVN,Clovis Municipal Airport,Clovis,NM,34.42659,-103.07879,4216,3,7200,FAA,no
+KOLS,OLS,Nogales International Airport,Nogales,AZ,31.4177,-110.848,3955,1,7200,FAA,no
+KPWM,PWM,Portland International Jetport,Portland,ME,43.6462,-70.3093,76,2,7200,FAA,no
+PASI,SIT,Sitka Rocky Gutierrez Airport,Sitka,AK,57.0471,-135.362,26,1,7200,FAA,no
+KPGD,PGD,Punta Gorda Airport,Punta Gorda,FL,26.9202,-81.9905,26,3,7193,FAA,no
+KMRY,MRY,Monterey Regional Airport,Monterey,CA,36.58678,-121.84418,257,2,7175,FAA,no
+KPGV,PGV,Pitt-Greenville Airport,Greenville,NC,35.63553,-77.38426,26,2,7175,FAA,no
+KDCA,DCA,Ronald Reagan Washington National Airport,Washington,DC,38.8521,-77.0377,14,3,7169,FAA,no
+KTPH,TPH,Tonopah Airport,Tonopah,NV,38.0602,-117.087,5430,2,7160,FAA,no
+KTUP,TUP,Tupelo Regional Airport,Tupelo,MS,34.2681,-88.7699,346,1,7150,FAA,no
+KBBG,BKG,Branson Airport,Branson,MO,36.53208,-93.20054,1302,1,7140,FAA,no
+KMFE,MFE,McAllen Miller International Airport,McAllen,TX,26.17614,-98.23797,107,2,7120,FAA,no
+KTEX,TEX,Telluride Regional Airport,Telluride,CO,37.9538,-107.908,9070,1,7111,FAA,no
+KACT,ACT,Waco Regional Airport,Waco,TX,31.6113,-97.2305,516,2,7107,FAA,no
+KLBL,LBL,Liberal Mid-America Regional Airport,Liberal,KS,37.0442,-100.96,2885,2,7105,FAA,no
+KTCC,TCC,Tucumcari Municipal Airport,Tucumcari,NM,35.1828,-103.603,4065,2,7104,FAA,no
+KMCN,MCN,Middle Georgia Regional Airport,Macon,GA,32.6928,-83.6492,355,2,7101,FAA,no
+KBRD,BRD,Brainerd Lakes Regional Airport,Brainerd,MN,46.40286,-94.12973,1232,2,7100,FAA,no
+KLYH,LYH,Lynchburg Regional Airport - Preston Glenn Field,Lynchburg,VA,37.3267,-79.2004,938,2,7100,FAA,no
+KOAJ,OAJ,Albert J Ellis Airport,Richlands,NC,34.8292,-77.6121,93,1,7100,FAA,no
+KPUW,PUW,Pullman-Moscow Regional Airport,Pullman,WA,46.7416,-117.11163,2567,1,7100,FAA,no
+PABR,BRW,Wiley Post Will Rogers Memorial Airport,Utqiaġvik,AK,71.2854,-156.76601,49,1,7100,FAA,no
+KRWI,RWI,Rocky Mount Wilson Regional Airport,Rocky Mount,NC,35.8563,-77.8919,158,1,7099,FAA,no
+KUIN,UIN,Quincy Regional Airport Baldwin Field,Quincy,IL,39.9427,-91.1946,768,2,7098,FAA,no
+KEAR,EAR,Kearney Regional Airport,Kearney,NE,40.727,-99.0068,2132,2,7094,FAA,no
+KRDM,RDM,Roberts Field,Redmond,OR,44.2541,-121.15,3082,2,7038,FAA,no
+KHTS,HTS,Tri-State Airport / Milton J. Ferguson Field,Huntington,WV,38.3667,-82.558,828,1,7017,FAA,no
+KTVC,TVC,Cherry Capital Airport,Traverse City,MI,44.7414,-85.5822,624,2,7016,FAA,no
+KBED,BED,Laurence G Hanscom Field,Bedford,MA,42.47,-71.289,132,2,7011,FAA,no
+KRWL,RWL,Rawlins Municipal Airport/Harvey Field,Rawlins,WY,41.8056,-107.2,6817,2,7008,FAA,no
+KRMG,RMG,Richard B Russell Airport,Rome,GA,34.3506,-85.158,644,2,7007,FAA,no
+KISP,ISP,Long Island MacArthur Airport,Islip,NY,40.79632,-73.1017,99,3,7006,FAA,no
+KBJI,BJI,Bemidji Regional Airport,Bemidji,MN,47.5094,-94.9337,1391,2,7004,FAA,no
+KJST,JST,John Murtha Johnstown Cambria County Airport,Johnstown,PA,40.3161,-78.8339,2284,2,7004,FAA,no
+KLEX,LEX,Blue Grass Airport,Lexington,KY,38.03507,-84.60674,980,2,7004,FAA,no
+KPNS,PNS,Pensacola International Airport,Pensacola,FL,30.47272,-87.18664,121,2,7004,FAA,no
+KHUT,HUT,Hutchinson Municipal Airport,Hutchinson,KS,38.0655,-97.8606,1542,3,7003,FAA,no
+KLWB,LWB,Greenbrier Valley Airport,Lewisburg,WV,37.85791,-80.40044,2302,1,7003,FAA,no
+KRDD,RDD,Redding Municipal Airport,Redding,CA,40.509,-122.293,505,2,7003,FAA,no
+KANB,ANB,Anniston Regional Airport,Anniston,AL,33.5882,-85.8581,612,1,7002,FAA,no
+KCPS,CPS,St Louis Downtown Airport,Cahokia/St Louis,IL,38.5707,-90.1562,413,3,7002,FAA,no
+KGRI,GRI,Central Nebraska Regional Airport,Grand Island,NE,40.9675,-98.3096,1847,2,7002,FAA,no
+KLGA,LGA,LaGuardia Airport,New York,NY,40.7772,-73.8726,21,2,7002,FAA,no
+KTKI,DTX,McKinney National Airport,Dallas,TX,33.1779,-96.5905,589,1,7002,FAA,no
+KART,ART,Watertown International Airport,Watertown,NY,43.9919,-76.0217,331,2,7001,FAA,no
+KORH,ORH,Worcester Regional Airport,Worcester,MA,42.2673,-71.8757,1009,2,7001,FAA,no
+KSCH,SCH,Schenectady County Airport,Schenectady,NY,42.8525,-73.9289,378,2,7001,FAA,no
+KTRK,TKF,Truckee Tahoe Airport,Truckee,CA,39.31863,-120.14056,5904,2,7001,FAA,no
+KVPZ,VPZ,Porter County Municipal Airport,Valparaiso,IN,41.454,-87.0071,770,2,7001,FAA,no
+KCLL,CLL,Easterwood Field,College Station,TX,30.5886,-96.3638,321,2,7000,FAA,no
+KEAT,EAT,Pangborn Memorial Airport,Wenatchee,WA,47.3989,-120.207,1249,1,7000,FAA,no
+KHGR,HGR,Hagerstown Regional Richard A Henson Field,Hagerstown,MD,39.70877,-77.72801,703,2,7000,FAA,no
+KLBX,LJN,Texas Gulf Coast Regional Airport,Angleton,TX,29.1086,-95.4621,25,1,7000,FAA,no
+KMMH,MMH,Mammoth Yosemite Airport,Mammoth Lakes,CA,37.62538,-118.84306,7135,1,7000,FAA,no
+KOQU,NCO,Quonset State Airport,North Kingstown,RI,41.5971,-71.4121,18,2,7000,FAA,no
+KPNE,PNE,Northeast Philadelphia Airport,Philadelphia,PA,40.08241,-75.01061,120,2,7000,FAA,no
+KRIL,RIL,Garfield County Regional Airport,Rifle,CO,39.5263,-107.727,5537,1,7000,FAA,no
+KTPL,TPL,Draughon Miller Central Texas Regional Airport,Temple,TX,31.1525,-97.4078,682,2,7000,FAA,no
+KVEL,VEL,Vernal Regional Airport,Vernal,UT,40.43621,-109.51166,5274,1,7000,FAA,no
+KWMC,WMC,Winnemucca Municipal Airport,Winnemucca,NV,40.8966,-117.806,4308,2,7000,FAA,no
+KWRL,WRL,Worland Municipal Airport,Worland,WY,43.9657,-107.951,4252,3,7000,FAA,no
+KMTN,MTN,Martin State Airport,Baltimore,MD,39.3257,-76.4138,22,1,6999,FAA,no
+PHOG,OGG,Kahului International Airport,Kahului,HI,20.89626,-156.43184,55,2,6998,FAA,no
+KCSG,CSG,Columbus Airport,Columbus,GA,32.51642,-84.9396,398,2,6997,FAA,no
+KTEB,TEB,Teterboro Airport,Teterboro,NJ,40.8501,-74.0608,8,2,6997,FAA,no
+KITH,ITH,Ithaca Tompkins Regional Airport,Ithaca,NY,42.491,-76.4584,1099,2,6977,FAA,no
+KAZO,AZO,Kalamazoo/Battle Creek International Airport,Kalamazoo,MI,42.2321,-85.54964,874,3,6952,FAA,no
+KLNS,LNS,Lancaster Airport,Lancaster,PA,40.1217,-76.2961,403,2,6933,FAA,no
+KABR,ABR,Aberdeen Regional Airport,Aberdeen,SD,45.4491,-98.4218,1302,2,6901,FAA,no
+KPIR,PIR,Pierre Regional Airport,Pierre,SD,44.3827,-100.286,1744,2,6900,FAA,no
+KDDC,DDC,Dodge City Regional Airport,Dodge City,KS,37.7634,-99.9656,2596,2,6899,FAA,no
+KATY,ATY,Watertown Regional Airport,Watertown,SD,44.914,-97.1547,1749,2,6898,FAA,no
+KBUR,BUR,Hollywood Burbank/Bob Hope Airport,Burbank,CA,34.20283,-118.35805,778,2,6886,FAA,no
+KNEW,NEW,Lakefront Airport,New Orleans,LA,30.0424,-90.0283,7,3,6879,FAA,no
+KFRG,FRG,Republic Airport,East Farmingdale,NY,40.72858,-73.41427,82,2,6833,FAA,no
+KIGM,IGM,Kingman Airport,Kingman,AZ,35.2595,-113.938,3449,2,6827,FAA,no
+KMKC,MKC,Charles B. Wheeler Downtown Airport,Kansas City,MO,39.1232,-94.5928,757,2,6827,FAA,no
+KIPT,IPT,Williamsport Regional Airport,Williamsport,PA,41.24213,-76.92245,528,2,6825,FAA,no
+KBPI,BPI,Miley Memorial Field,Big Piney,WY,42.5851,-110.111,6994,2,6803,FAA,no
+KSVC,SVC,Grant County Airport,Silver City,NM,32.6367,-108.15474,5446,4,6803,FAA,no
+KCHO,CHO,Charlottesville Albemarle Airport,Charlottesville,VA,38.1386,-78.4529,640,1,6801,FAA,no
+KOLU,OLU,Columbus Municipal Airport,Columbus,NE,41.44814,-97.34017,1447,2,6801,FAA,no
+KDUA,DUA,Durant Regional Airport - Eaker Field,Durant,OK,33.93968,-96.39507,699,1,6800,FAA,no
+KRHI,RHI,Rhinelander Oneida County Airport,Rhinelander,WI,45.6312,-89.4675,1623,2,6800,FAA,no
+KROA,ROA,Roanoke–Blacksburg Regional Airport,Roanoke,VA,37.3255,-79.9754,1175,2,6800,FAA,no
+KHIB,HIB,Range Regional Airport,Hibbing,MN,47.38483,-92.83691,1354,2,6758,FAA,no
+KBPT,BPT,Jack Brooks Regional Airport,Beaumont/Port Arthur,TX,29.9508,-94.0207,15,2,6751,FAA,no
+KBKW,BKW,Raleigh County Memorial Airport,Beaver,WV,37.7873,-81.1242,2504,2,6750,FAA,no
+PAGS,GST,Gustavus Airport,Gustavus,AK,58.4253,-135.707,36,2,6720,FAA,no
+KCRW,CRW,Yeager Airport,Charleston,WV,38.3731,-81.5932,947,1,6715,FAA,no
+KFMN,FMN,Four Corners Regional Airport,Farmington,NM,36.7412,-108.23,5507,2,6704,FAA,no
+KUNV,SCE,State College Regional Airport,State College,PA,40.84937,-77.84852,1231,1,6701,FAA,no
+PAHO,HOM,Homer Airport,Homer,AK,59.64446,-151.47923,84,1,6701,FAA,no
+KBLI,BLI,Bellingham International Airport,Bellingham,WA,48.7928,-122.538,171,1,6700,FAA,no
+KMSL,MSL,Northwest Alabama Regional Airport,Muscle Shoals,AL,34.74512,-87.61298,550,2,6694,FAA,no
+KINT,INT,Smith Reynolds Airport,Winston Salem,NC,36.1337,-80.222,969,2,6655,FAA,no
+KBKL,BKL,Burke Lakefront Airport,Cleveland,OH,41.5175,-81.6833,584,2,6604,FAA,no
+KTXK,TXK,Texarkana Regional Airport (Webb Field),Texarkana,AR,33.4537,-93.991,390,2,6602,FAA,no
+KABY,ABY,Southwest Georgia Regional Airport,Albany,GA,31.53295,-84.19621,196,2,6601,FAA,no
+KELD,ELD,South Arkansas Regional Airport at Goodwin Field,El Dorado,AR,33.221,-92.8133,277,2,6601,FAA,no
+KAPF,APF,Naples Municipal Airport,Naples,FL,26.1526,-81.7753,8,3,6600,FAA,no
+KENW,ENW,Kenosha Regional Airport,Kenosha,WI,42.5957,-87.9278,743,3,6600,FAA,no
+KHIO,HIO,Portland Hillsboro Airport,Portland,OR,45.5404,-122.95,208,3,6600,FAA,no
+KLAF,LAF,Purdue University Airport,West Lafayette,IN,40.41287,-86.93936,606,2,6600,FAA,no
+KSNY,SNY,Sidney Municipal Airport Lloyd W Carr Field,Sidney,NE,41.1013,-102.985,4314,2,6600,FAA,no
+KHOT,HOT,Memorial Field Airport,Hot Springs,AR,34.4788,-93.09626,540,2,6595,FAA,no
+KSLK,SLK,Adirondack Regional Airport,Saranac Lake,NY,44.38691,-74.20463,1663,2,6573,FAA,no
+KVIS,VIS,Visalia Municipal Airport,Visalia,CA,36.3187,-119.393,292,1,6562,FAA,no
+KHPN,HPN,Westchester County Airport,White Plains,NY,41.067,-73.7076,439,2,6549,FAA,no
+KFOD,FOD,Fort Dodge Regional Airport,Fort Dodge,IA,42.55262,-94.19124,1156,2,6547,FAA,no
+KBLH,BLH,Blythe Airport,Blythe,CA,33.6192,-114.717,400,2,6543,FAA,no
+KALW,ALW,Walla Walla Regional Airport,Walla Walla,WA,46.0949,-118.288,1194,1,6527,FAA,no
+KMDW,MDW,Chicago Midway International Airport,Chicago,IL,41.786,-87.7524,620,4,6522,FAA,no
+KPTK,PTK,Oakland County International Airport,Pontiac,MI,42.6655,-83.4201,981,3,6521,FAA,no
+KPLN,PLN,Pellston Regional Airport of Emmet County Airport,Pellston,MI,45.5709,-84.7967,721,2,6513,FAA,no
+KLWS,LWS,Lewiston Nez Perce County Airport,Lewiston,ID,46.3745,-117.015,1442,2,6511,FAA,no
+KMDH,MDH,Southern Illinois Airport,Murphysboro,IL,37.7781,-89.252,411,3,6506,FAA,no
+KTVF,TVF,Thief River Falls Regional Airport,Thief River Falls,MN,48.0657,-96.185,1119,2,6504,FAA,no
+KBAZ,,New Braunfels National Airport,New Braunfels,TX,29.7045,-98.0422,658,2,6503,FAA,no
+KPIB,PIB,Hattiesburg Laurel Regional Airport,Moselle,MS,31.4671,-89.3371,298,1,6503,FAA,no
+KDBQ,DBQ,Dubuque Regional Airport,Dubuque,IA,42.402,-90.7095,1076,2,6502,FAA,no
+KFLO,FLO,Florence Regional Airport,Florence,SC,34.1854,-79.7239,147,2,6502,FAA,no
+KIMT,IMT,Ford Airport,Kingsford,MI,45.81911,-88.11456,1182,2,6502,FAA,no
+KJLN,JLN,Joplin Regional Airport,Joplin,MO,37.1518,-94.4983,978,2,6502,FAA,no
+KJMS,JMS,Jamestown Regional Airport,Jamestown,ND,46.9297,-98.6782,1500,2,6502,FAA,no
+KAGC,AGC,Allegheny County Airport,Pittsburgh,PA,40.3544,-79.9302,1252,2,6501,FAA,no
+KBWG,BWG,Bowling Green Warren County Regional Airport,Bowling Green,KY,36.9645,-86.4197,547,2,6501,FAA,no
+KCMX,CMX,Houghton County Memorial Airport,Hancock,MI,47.1684,-88.4891,1095,2,6501,FAA,no
+KGWO,GWO,Greenwood–Leflore Airport,Greenwood,MS,33.49502,-90.0882,162,2,6501,FAA,no
+KHND,HSH,Henderson Executive Airport,Las Vegas,NV,35.9728,-115.134,2491,2,6501,FAA,no
+KHYS,HYS,Hays Regional Airport,Hays,KS,38.84452,-99.27315,1999,2,6501,FAA,no
+KMCW,MCW,Mason City Municipal Airport,Mason City,IA,43.1598,-93.32972,1213,2,6501,FAA,no
+KBMG,BMG,Monroe County Airport,Bloomington,IN,39.146,-86.6167,846,2,6500,FAA,no
+KCGI,CGI,Cape Girardeau Regional Airport,Cape Girardeau,MO,37.2253,-89.5708,342,2,6500,FAA,no
+KJWY,,Mid-Way Regional Airport,Midlothian/Waxahachie,TX,32.4587,-96.9124,727,1,6500,FAA,no
+KLCH,LCH,Lake Charles Regional Airport,Lake Charles,LA,30.1261,-93.2233,14,2,6500,FAA,no
+KMIE,MIE,Delaware County Johnson Field,Muncie,IN,40.2423,-85.3959,937,2,6500,FAA,no
+KMKG,MKG,Muskegon County Airport,Muskegon,MI,43.1695,-86.2382,628,2,6500,FAA,no
+KPAH,PAH,Barkley Regional Airport,Paducah,KY,37.0608,-88.7738,410,2,6500,FAA,no
+PASC,SCC,Deadhorse Airport,Deadhorse,AK,70.1947,-148.465,67,1,6500,FAA,no
+PASN,SNP,St Paul Island Airport,St Paul Island,AK,57.16631,-170.22255,66,1,6500,FAA,no
+PAVD,VDZ,Valdez Pioneer Field,Valdez,AK,61.13271,-146.24657,128,1,6500,FAA,no
+PHLI,LIH,Lihue Airport,"Lihue, Kauai",HI,21.97439,-159.33715,152,2,6500,FAA,no
+KFDY,FDY,Findlay Airport,Findlay,OH,41.0135,-83.6687,813,2,6499,FAA,no
+KESC,ESC,Delta County Airport,Escanaba,MI,45.7232,-87.08862,609,2,6498,FAA,no
+KTCL,TCL,Tuscaloosa National Airport,Tuscaloosa,AL,33.2206,-87.6114,170,2,6498,FAA,no
+KFPR,FPR,Treasure Coast International Airport,Fort Pierce,FL,27.4951,-80.3683,23,3,6492,FAA,no
+KSTP,STP,Saint Paul Downtown Holman Field,Saint Paul,MN,44.93479,-93.06004,705,3,6491,FAA,no
+KEWN,EWN,Coastal Carolina Regional Airport,New Bern,NC,35.073,-77.0429,18,2,6452,FAA,no
+KMCK,MCK,McCook Ben Nelson Regional Airport,McCook,NE,40.20779,-100.59279,2583,3,6450,FAA,no
+KDUG,DUG,Bisbee Douglas International Airport,Douglas Bisbee,AZ,31.46414,-109.60456,4150,2,6430,FAA,no
+KFMY,FMY,Page Field,Fort Myers,FL,26.5866,-81.8633,17,2,6406,FAA,no
+KDAG,DAG,Barstow Daggett Airport,Daggett,CA,34.8537,-116.787,1930,2,6402,FAA,no
+KBAK,CLU,Columbus Municipal Airport,Columbus,IN,39.26239,-85.89558,656,2,6401,FAA,no
+KHKY,HKY,Hickory Regional Airport,Hickory,NC,35.7411,-81.3895,1190,1,6401,FAA,no
+KDHT,DHT,Dalhart Municipal Airport,Dalhart,TX,36.0226,-102.547,3991,2,6400,FAA,no
+KDVL,DVL,Devils Lake Regional Airport,Devils Lake,ND,48.11545,-98.9088,1469,2,6400,FAA,no
+KOGS,OGS,Ogdensburg International Airport,Ogdensburg,NY,44.6819,-75.4655,302,1,6400,FAA,no
+PABE,BET,Bethel Airport,Bethel,AK,60.7798,-161.838,128,3,6400,FAA,no
+PADL,DLG,Dillingham Airport,Dillingham,AK,59.0447,-158.505,82,1,6400,FAA,no
+PAPG,PSG,Petersburg James A Johnson Airport,Petersburg,AK,56.8017,-132.94501,113,1,6400,FAA,no
+KRDG,RDG,Reading Regional Airport (Carl A Spaatz Field),Reading,PA,40.3785,-75.9652,343,2,6350,FAA,no
+KCLM,CLM,William R Fairchild International Airport,Port Angeles,WA,48.1202,-123.5,291,2,6347,FAA,no
+KAKR,AKC,Akron Fulton International Airport,Akron,OH,41.03735,-81.46784,1067,1,6336,FAA,no
+KHYI,,San Marcos Regional Airport,San Marcos,TX,29.8927,-97.863,595,3,6330,FAA,no
+KBFD,BFD,Bradford Regional Airport,Bradford,PA,41.8031,-78.6401,2143,2,6307,FAA,no
+KLAA,LAA,Southeast Colorado Regional Airport,Lamar,CO,38.06641,-102.69137,3705,2,6304,FAA,no
+KACK,ACK,Nantucket Memorial Airport,Nantucket,MA,41.2531,-70.0602,47,2,6303,FAA,no
+KPDT,PDT,Eastern Oregon Regional Airport at Pendleton,Pendleton,OR,45.6951,-118.841,1494,2,6301,FAA,no
+KDRT,DRT,Del Rio International Airport,Del Rio,TX,29.3742,-100.927,1002,1,6300,FAA,no
+KJAC,JAC,Jackson Hole Airport,Jackson,WY,43.6073,-110.738,6451,1,6300,FAA,no
+KLEE,LEE,Leesburg International Airport,Leesburg,FL,28.8231,-81.8087,76,2,6300,FAA,no
+PAOT,OTZ,Ralph Wien Memorial Airport,Kotzebue,AK,66.8847,-162.599,15,2,6300,FAA,no
+KRYY,,Cobb County International Airport-McCollum Field,Atlanta,GA,34.01316,-84.59721,1040,1,6295,FAA,no
+KBCT,BCT,Boca Raton Airport,Boca Raton,FL,26.3785,-80.1077,13,1,6276,FAA,no
+KADH,ADT,Ada Regional Airport,Ada,OK,34.80521,-96.67199,1016,2,6203,FAA,no
+KEEN,EEN,Dillant Hopkins Airport,Keene,NH,42.8984,-72.2708,488,2,6201,FAA,no
+KHEF,MNZ,Washington Manassas Harry P. Davis Field,Manassas,VA,38.72302,-77.51542,192,2,6200,FAA,no
+KJBR,JBR,Jonesboro Municipal Airport,Jonesboro,AR,35.8317,-90.6464,262,2,6200,FAA,no
+PANI,ANI,Aniak Airport,Aniak,AK,61.5816,-159.543,97,1,6200,FAA,no
+KTOI,TOI,Troy Municipal Airport at N Kenneth Campbell Field,Troy,AL,31.8604,-86.0121,397,2,6197,FAA,no
+PAOM,OME,Nome Airport,Nome,AK,64.5122,-165.44501,41,2,6176,FAA,no
+KHRO,HRO,Boone County Airport,Harrison,AR,36.2615,-93.1547,1364,1,6161,FAA,no
+KGRF,GRF,Gray Army Air Field,Fort Lewis/Tacoma,WA,47.0792,-122.581,301,1,6124,FAA,yes
+KAHN,AHN,Athens Ben Epps Airport,Athens,GA,33.94884,-83.32563,812,2,6122,FAA,no
+KBRL,BRL,Southeast Iowa Regional Airport,Burlington,IA,40.7832,-91.1255,699,2,6102,FAA,no
+KCXP,CSN,Carson Airport,Carson City,NV,39.19433,-119.73431,4704,1,6101,FAA,no
+KLUK,LUK,Cincinnati Municipal Airport Lunken Field,Cincinnati,OH,39.10236,-84.41894,482,2,6101,FAA,no
+KMYL,MYL,McCall Municipal Airport,McCall,ID,44.88884,-116.10111,5024,1,6101,FAA,no
+KSBP,SBP,San Luis County Regional Airport,San Luis Obispo,CA,35.2368,-120.642,212,2,6101,FAA,no
+KLWT,LWT,Lewistown Municipal Airport,Lewistown,MT,47.04843,-109.46614,4170,3,6100,FAA,no
+KHBG,HBG,Hattiesburg Bobby L Chain Municipal Airport,Hattiesburg,MS,31.2648,-89.2528,151,1,6094,FAA,no
+KYKN,YKN,Chan Gurney Municipal Airport,Yankton,SD,42.9167,-97.3859,1306,2,6094,FAA,no
+KSBA,SBA,Santa Barbara Municipal Airport,Santa Barbara,CA,34.4262,-119.84,14,3,6052,FAA,no
+KACV,ACV,California Redwood Coast-Humboldt County Airport,Arcata/Eureka,CA,40.9781,-124.109,222,2,6046,FAA,no
+KTBN,TBN,Waynesville-St. Robert Regional Airport-Forney Field,Fort Leonard Wood,MO,37.7416,-92.1407,1160,1,6037,FAA,no
+KL71,,California City Municipal Airport,California City,CA,35.15138,-118.01606,2454,1,6027,FAA,no
+KEDC,,Austin Executive Airport,Pflugerville,TX,30.39805,-97.56691,620,2,6025,FAA,no
+KELY,ELY,Ely Airport Yelland Field,Ely,NV,39.2997,-114.842,6260,2,6017,FAA,no
+KCMA,,Camarillo International Airport,Camarillo,CA,34.2137,-119.094,77,1,6013,FAA,no
+KPRB,PRB,Paso Robles Municipal Airport,Paso Robles,CA,35.6729,-120.627,838,2,6008,FAA,no
+KMKL,MKL,McKellar-Sipes Regional Airport,Jackson,TN,35.5999,-88.9156,435,2,6007,FAA,no
+KMYV,MYV,Yuba County Airport,Marysville,CA,39.0978,-121.57,64,2,6007,FAA,no
+KTTN,TTN,Trenton Mercer Airport,Ewing Township,NJ,40.2767,-74.8135,213,2,6006,FAA,no
+PAAQ,PAQ,"Warren ""Bud"" Woods Palmer Municipal Airport",Palmer,AK,61.5949,-149.08901,249,3,6006,FAA,no
+KCON,CON,Concord Municipal Airport,Concord,NH,43.2027,-71.5023,342,2,6005,FAA,no
+KFYV,FYV,Drake Field,Fayetteville,AR,36.0051,-94.1701,1252,1,6005,FAA,no
+KIRK,IRK,Kirksville Regional Airport,Kirksville,MO,40.0935,-92.5449,966,2,6005,FAA,no
+KNFG,,Camp Pendleton MCAS (Munn Field) Airport,Oceanside,CA,33.3013,-117.355,78,1,6005,FAA,yes
+KORL,ORL,Orlando Executive Airport,Orlando,FL,28.5455,-81.3329,113,2,6004,FAA,no
+KSNS,SNS,Salinas Municipal Airport,Salinas,CA,36.6628,-121.606,84,2,6004,FAA,no
+KMIV,MIV,Millville Municipal Airport,Millville,NJ,39.3678,-75.0722,85,2,6003,FAA,no
+KNSE,NSE,Whiting Field Naval Air Station - North,Milton,FL,30.7242,-87.0219,199,2,6003,FAA,yes
+KAND,AND,Anderson Regional Airport,Anderson,SC,34.4946,-82.7094,782,2,6002,FAA,no
+KFXE,FXE,Fort Lauderdale Executive Airport,Fort Lauderdale,FL,26.1973,-80.1707,13,2,6002,FAA,no
+KNDZ,,Whiting Field Naval Air Station South Airport,Milton,FL,30.7044,-87.023,177,2,6002,FAA,yes
+KPRX,PRX,Cox Field,Paris,TX,33.6366,-95.4508,548,3,6002,FAA,no
+KSHD,SHD,Shenandoah Valley Regional Airport,Weyers Cave,VA,38.2638,-78.8964,1201,1,6002,FAA,no
+KWWR,WWR,West Woodward Airport,Woodward,OK,36.438,-99.52267,2189,2,6002,FAA,no
+PHBK,BKH,Barking Sands Airport,Kekaha,HI,22.0228,-159.785,23,1,6002,FAA,no
+KGLS,GLS,Scholes International At Galveston Airport,Galveston,TX,29.2653,-94.8604,6,2,6001,FAA,no
+KISM,ISM,Kissimmee Gateway Airport,Orlando,FL,28.2898,-81.4371,82,2,6001,FAA,no
+KOTM,OTM,Ottumwa Regional Airport,Ottumwa,IA,41.10637,-92.44984,846,2,6001,FAA,no
+KPDK,PDK,DeKalb Peachtree Airport,Atlanta,GA,33.87633,-84.30213,998,3,6001,FAA,no
+KUGN,UGN,Waukegan National Airport,Chicago/Waukegan,IL,42.4222,-87.8679,728,2,6001,FAA,no
+K79J,,South Alabama Regional At Bill Benton Field Airport,Andalusia/Opp,AL,31.3088,-86.3938,310,1,6000,FAA,no
+KPWT,PWT,Bremerton National Airport,Bremerton,WA,47.4902,-122.765,444,1,6000,FAA,no
+KSTS,STS,Charles M. Schulz Sonoma County Airport,Santa Rosa,CA,38.509,-122.813,129,2,6000,FAA,no
+KTMB,TMB,Miami Executive Airport,Miami,FL,25.6479,-80.4328,10,3,6000,FAA,no
+PAGA,GAL,Edward G. Pitka Sr Airport,Galena,AK,64.7362,-156.937,154,2,6000,FAA,no
+PAWG,WRG,Wrangell Airport,Wrangell,AK,56.4843,-132.37,44,1,6000,FAA,no
+KCDR,CDR,Chadron Municipal Airport,Chadron,NE,42.8376,-103.095,3298,2,5998,FAA,no
+KESF,ESF,Esler Army Airfield / Esler Regional Airport,Alexandria,LA,31.39427,-92.29408,112,2,5998,FAA,no
+KMMU,MMU,Morristown Municipal Airport,Morristown,NJ,40.79906,-74.41495,187,2,5998,FAA,no
+KPBF,PBF,"Pine Bluff Regional Airport, Grider Field",Pine Bluff,AR,34.17412,-91.93564,206,1,5998,FAA,no
+KALI,ALI,Alice International Airport,Alice,TX,27.7409,-98.0269,178,2,5997,FAA,no
+KCRE,CRE,Grand Strand Airport,North Myrtle Beach,SC,33.8117,-78.7239,32,1,5997,FAA,no
+KMWL,MWL,Mineral Wells Regional Airport,Mineral Wells,TX,32.7816,-98.0602,974,2,5996,FAA,no
+KIKK,IKK,Greater Kankakee Airport,Kankakee,IL,41.0714,-87.8463,630,2,5981,FAA,no
+KOTH,OTH,Southwest Oregon Regional Airport,North Bend,OR,43.4171,-124.246,17,2,5980,FAA,no
+KOXR,OXR,Oxnard Airport,Oxnard,CA,34.2008,-119.207,45,1,5953,FAA,no
+KPGA,PGA,Page Municipal Airport,Page,AZ,36.92423,-111.44772,4317,2,5950,FAA,no
+KCDS,CDS,Childress Municipal Airport,Childress,TX,34.4338,-100.288,1954,2,5949,FAA,no
+PAMC,MCG,McGrath Airport,McGrath,AK,62.9529,-155.606,343,2,5936,FAA,no
+KMCE,MCE,Merced Regional Macready Field,Merced,CA,37.2847,-120.514,155,1,5914,FAA,no
+KGUY,GUY,Guymon Municipal Airport,Guymon,OK,36.6851,-101.508,3125,2,5904,FAA,no
+KMOD,MOD,Modesto City Co-Harry Sham Field,Modesto,CA,37.6258,-120.954,99,2,5904,FAA,no
+KCVO,CVO,Corvallis Municipal Airport,Corvallis,OR,44.4972,-123.29,250,2,5900,FAA,no
+KDAN,DAN,Danville Regional Airport,Danville,VA,36.5729,-79.3361,571,2,5900,FAA,no
+KHZY,JFN,Northeast Ohio Regional Airport,Ashtabula,OH,41.778,-80.6955,926,1,5900,FAA,no
+PAUN,UNK,Unalakleet Airport,Unalakleet,AK,63.8884,-160.799,27,2,5900,FAA,no
+KSVR,,South Valley Regional Airport,Salt Lake City,UT,40.6195,-111.993,4606,1,5862,FAA,no
+KSUA,SUA,Witham Field,Stuart,FL,27.1817,-80.2211,16,3,5828,FAA,no
+KSLE,SLE,Salem-Willamette Valley Airport/McNary Field,Salem,OR,44.9095,-123.003,213,2,5811,FAA,no
+KOFK,OFK,Karl Stefan Memorial Airport,Norfolk,NE,41.9855,-97.4351,1573,2,5806,FAA,no
+KSME,SME,Lake Cumberland Regional Airport,Somerset,KY,37.0534,-84.6159,927,1,5801,FAA,no
+KFTY,FTY,Fulton County Airport Brown Field,Atlanta,GA,33.7791,-84.5214,841,1,5797,FAA,no
+KAST,AST,Astoria Regional Airport,Astoria,OR,46.158,-123.879,15,2,5794,FAA,no
+KMLS,MLS,Miles City Airport - Frank Wiley Field,Miles City,MT,46.42727,-105.88537,2634,2,5764,FAA,no
+KLOZ,LOZ,London-Corbin Airport/Magee Field,London,KY,37.0822,-84.0849,1212,1,5750,FAA,no
+KSDY,SDY,Sidney - Richland Regional Airport,Sidney,MT,47.70514,-104.19442,1985,2,5705,FAA,no
+KGDV,GDV,Dawson Community Airport,Glendive,MT,47.13766,-104.80691,2458,2,5704,FAA,no
+KLVM,LVM,Mission Field,Livingston,MT,45.6994,-110.448,4659,3,5701,FAA,no
+KSNA,SNA,John Wayne Orange County International Airport,Santa Ana,CA,33.67506,-117.86928,56,2,5700,FAA,no
+KPCW,,Erie-Ottawa International Airport,Port Clinton,OH,41.51565,-82.86833,590,2,5646,FAA,no
+KMLC,MLC,Mc Alester Regional Airport,Mc Alester,OK,34.8824,-95.7835,771,1,5602,FAA,no
+KMSS,MSS,Massena International Airport Richards Field,Massena,NY,44.93616,-74.8443,222,2,5601,FAA,no
+KHVN,HVN,Tweed New Haven Airport,New Haven,CT,41.26287,-72.88769,13,1,5600,FAA,no
+KUOX,UOX,University Oxford Airport,Oxford,MS,34.3843,-89.5368,452,1,5600,FAA,no
+PAII,EGX,Egegik Airport,Egegik,AK,58.18439,-157.37487,92,2,5600,FAA,no
+KELO,LYU,Ely Municipal Airport,Ely,MN,47.8245,-91.8307,1456,1,5596,FAA,no
+KSSI,SSI,St Simons Island Airport,St Simons Island,GA,31.1518,-81.3913,19,2,5584,FAA,no
+KLOL,LOL,Derby Field,Lovelock,NV,40.0664,-118.565,3908,2,5529,FAA,no
+KSMN,SMN,Lemhi County Airport,Salmon,ID,45.12223,-113.88196,4044,1,5510,FAA,no
+KHBR,HBR,Hobart Regional Airport,Hobart,OK,34.99132,-99.05131,1563,2,5507,FAA,no
+KRNH,RNH,New Richmond Regional Airport,New Richmond,WI,45.1483,-92.5381,998,2,5507,FAA,no
+KLBT,LBT,Lumberton Regional Airport,Lumberton,NC,34.61077,-79.05943,125,2,5505,FAA,no
+KMVY,MVY,Martha's Vineyard Airport,Martha's Vineyard,MA,41.3931,-70.6143,67,2,5504,FAA,no
+KDUJ,DUJ,DuBois Regional Airport,Dubois,PA,41.1783,-78.8987,1817,1,5503,FAA,no
+KSAC,SAC,Sacramento Executive Airport,Sacramento,CA,38.5125,-121.493,23,2,5503,FAA,no
+KCGF,CGF,Cuyahoga County Airport,Cleveland,OH,41.5651,-81.4864,876,1,5502,FAA,no
+KJNX,,Johnston Regional Airport,Smithfield,NC,35.5409,-78.3903,164,1,5500,FAA,no
+KJYO,,Leesburg Executive Airport,Leesburg,VA,39.078,-77.5575,390,1,5500,FAA,no
+KOLM,OLM,Olympia Regional Airport,Olympia,WA,46.9694,-122.903,208,2,5500,FAA,no
+KRHP,,Western Carolina Regional Airport,Andrews,NC,35.1952,-83.863,1699,1,5500,FAA,no
+KTAD,TAD,Perry Stokes Airport,Trinidad,CO,37.2594,-104.341,5762,2,5500,FAA,no
+KGLD,GLD,Goodland Municipal Airport,Goodland,KS,39.3707,-101.69975,3658,3,5499,FAA,no
+KBDE,BDE,Baudette International Airport,Baudette,MN,48.7284,-94.6122,1085,1,5498,FAA,no
+KLEB,LEB,Lebanon Municipal Airport,Lebanon,NH,43.6261,-72.3042,606,2,5496,FAA,no
+KDRI,DRI,Beauregard Regional Airport,DeRidder,LA,30.8317,-93.3399,202,2,5494,FAA,no
+KAOO,AOO,Altoona Blair County Airport,Altoona,PA,40.2964,-78.32,1503,2,5465,FAA,no
+KRBL,RBL,Red Bluff Municipal Airport,Red Bluff,CA,40.1507,-122.252,352,1,5431,FAA,no
+KHYA,HYA,Cape Cod Gateway Airport,Hyannis,MA,41.6693,-70.2804,54,2,5425,FAA,no
+KCSV,CSV,Crossville Memorial Airport Whitson Field,Crossville,TN,35.95131,-85.08499,1882,1,5423,FAA,no
+KDAA,DAA,Davison Army Air Field,Fort Belvoir,VA,38.715,-77.181,74,1,5421,FAA,yes
+KMMV,,McMinnville Municipal Airport,McMinnville,OR,45.1944,-123.136,163,2,5420,FAA,no
+KRKD,RKD,Knox County Regional Airport,Rockland,ME,44.0601,-69.0992,55,2,5412,FAA,no
+KRAL,RAL,Riverside Municipal Airport,Riverside,CA,33.9519,-117.445,819,2,5401,FAA,no
+KEWB,EWB,New Bedford Regional Airport,New Bedford,MA,41.6761,-70.9569,79,2,5400,FAA,no
+KLFK,LFK,Angelina County Airport,Lufkin,TX,31.234,-94.75,296,2,5400,FAA,no
+KOGB,OGB,Orangeburg Municipal Airport,Orangeburg,SC,33.4568,-80.8595,195,2,5399,FAA,no
+KTTD,TTD,Portland Troutdale Airport,Portland,OR,45.5494,-122.401,39,1,5399,FAA,no
+KONP,ONP,Newport Municipal Airport,Newport,OR,44.5804,-124.058,160,2,5398,FAA,no
+KGMU,GMU,Greenville Downtown Airport,Greenville,SC,34.8479,-82.35022,1048,2,5393,FAA,no
+KRNT,RNT,Renton Municipal Airport,Renton,WA,47.4931,-122.216,32,1,5382,FAA,no
+KJXN,JXN,Jackson County Airport/Reynolds Field,Jackson,MI,42.26051,-84.46302,1001,2,5351,FAA,no
+KAWO,,Arlington Municipal Airport,Arlington,WA,48.16145,-122.15844,142,2,5332,FAA,no
+KIPL,IPL,Imperial County Airport,Imperial,CA,32.83539,-115.57403,-54,2,5308,FAA,no
+KRUT,RUT,Rutland - Southern Vermont Regional Airport,Rutland,VT,43.5294,-72.9496,787,2,5304,FAA,no
+KCTB,CTB,Cut Bank International Airport,Cut Bank,MT,48.60866,-112.37818,3858,2,5300,FAA,no
+KJHW,JHW,Chautauqua County-Jamestown Airport,Jamestown,NY,42.15425,-79.25401,1723,2,5300,FAA,no
+KWWD,WWD,Cape May County Airport,Wildwood,NJ,39.0085,-74.9083,22,2,5252,FAA,no
+KHVR,HVR,Havre City County Airport,Havre,MT,48.54139,-109.76286,2591,2,5205,FAA,no
+KAUW,AUW,Wausau Downtown Airport,Wausau,WI,44.9262,-89.6266,1201,2,5200,FAA,no
+KBHB,BHB,Hancock County-Bar Harbor Airport,Bar Harbor,ME,44.45,-68.3615,83,2,5200,FAA,no
+KFKL,FKL,Venango Regional Airport,Franklin,PA,41.3779,-79.8604,1540,2,5200,FAA,no
+KMGW,MGW,Morgantown Municipal Airport Walter L. (Bill) Hart Field,Morgantown,WV,39.6433,-79.9176,1244,1,5199,FAA,no
+PHMU,MUE,Waimea Kohala Airport,Waimea (Kamuela),HI,20.0013,-155.668,2671,1,5197,FAA,no
+KFTK,FTK,Godman Army Air Field,Fort Knox,KY,37.9071,-85.9721,754,2,5184,FAA,yes
+KNCA,,MCAS New River / McCutcheon Field,Jacksonville,NC,34.7084,-77.4397,26,2,5125,FAA,yes
+K67L,MFH,Mesquite Airport,Mesquite,NV,36.83311,-114.05593,1978,1,5121,FAA,no
+KBVU,BLD,Boulder City Municipal Airport,Boulder City,NV,35.94716,-114.8588,2203,2,5103,FAA,no
+KBNO,BNO,Burns Municipal Airport,Burns,OR,43.59046,-118.95515,4148,2,5101,FAA,no
+KRVS,RVS,Tulsa Riverside Airport,Tulsa,OK,36.0396,-95.9846,638,3,5101,FAA,no
+PAOR,ORT,Northway Airport,Northway,AK,62.9613,-141.929,1720,1,5100,FAA,no
+KAXN,AXN,Chandler Field,Alexandria,MN,45.8663,-95.3947,1425,2,5099,FAA,no
+KTOP,TOP,Philip Billard Municipal Airport,Topeka,KS,39.0699,-95.62261,881,2,5099,FAA,no
+KDLS,DLS,Columbia Gorge Regional Airport,Dallesport / The Dalles,OR,45.62098,-121.17078,246,2,5097,FAA,no
+KDET,DET,Coleman A. Young Municipal Airport,Detroit,MI,42.4092,-83.0099,624,1,5092,FAA,no
+KOLF,OLF,L M Clayton Airport,Wolf Point,MT,48.0945,-105.575,1988,1,5091,FAA,no
+PAIL,ILI,Iliamna Airport,Iliamna,AK,59.7544,-154.911,192,2,5086,FAA,no
+KBKE,BKE,Baker City Municipal Airport,Baker City,OR,44.8373,-117.809,3373,3,5084,FAA,no
+KEYW,EYW,Key West International Airport,Key West,FL,24.55612,-81.75958,3,1,5076,FAA,no
+KOZR,OZR,Cairns AAF (Fort Rucker) Air Field,Fort Rucker/Ozark,AL,31.2757,-85.7134,301,2,5025,FAA,yes
+KLLQ,,Monticello Municipal Ellis Field,Monticello,AR,33.6386,-91.751,268,1,5020,FAA,no
+KHUL,HUL,Houlton International Airport,Houlton,ME,46.1231,-67.7921,489,2,5015,FAA,no
+KCUB,CUB,Jim Hamilton L.B. Owens Airport,Columbia,SC,33.9705,-80.9952,193,1,5011,FAA,no
+KMTH,MTH,Florida Keys Marathon International Airport,Marathon,FL,24.72601,-81.05138,7,1,5008,FAA,no
+KONO,ONO,Ontario Municipal Airport,Oregon,OR,44.0198,-117.01329,2193,1,5006,FAA,no
+KEED,EED,Needles Airport,Needles,CA,34.7663,-114.623,983,2,5005,FAA,no
+KUTS,HTV,Huntsville Regional Airport,Huntsville,TX,30.7469,-95.5872,363,1,5005,FAA,no
+KVGT,VGT,North Las Vegas Airport,Las Vegas,NV,36.20907,-115.19398,2205,3,5005,FAA,no
+KGTU,,Georgetown Executive Airport at Johnny Gantt Field,Georgetown,TX,30.67754,-97.67852,790,2,5004,FAA,no
+KJCT,JCT,Kimble County Airport,Junction,TX,30.5113,-99.7635,1754,2,5004,FAA,no
+KOSU,OSU,The Ohio State University Airport - Don Scott Field,Columbus,OH,40.0798,-83.073,906,3,5004,FAA,no
+KHYR,HYR,Sawyer County Airport,Hayward,WI,46.0252,-91.4443,1216,2,5003,FAA,no
+KINK,INK,Winkler County Airport,Wink,TX,31.7796,-103.201,2822,2,5003,FAA,no
+KUAO,,Aurora State Airport,Aurora,OR,45.2471,-122.77,200,1,5003,FAA,no
+KAUG,AUG,Augusta State Airport,Augusta,ME,44.3206,-69.7973,352,2,5002,FAA,no
+KCEC,CEC,Jack Mc Namara Field Airport,Crescent City,CA,41.77893,-124.2364,61,2,5002,FAA,no
+KFSI,FSI,Henry Post Army Air Field,Fort Sill,OK,34.6498,-98.4022,1188,1,5002,FAA,yes
+KGGW,GGW,Glasgow Valley County Airport Wokal Field,Glasgow,MT,48.2125,-106.615,2296,2,5002,FAA,no
+KHLG,HLG,Wheeling Ohio County Airport,Wheeling,WV,40.175,-80.6463,1194,2,5002,FAA,no
+KNEL,NEL,Lakehurst Maxfield Field Airport,Lakehurst,NJ,40.0333,-74.3533,101,3,5002,FAA,no
+KSUZ,,Saline County Regional Airport,Bryant,AR,34.5906,-92.4794,389,1,5002,FAA,no
+KTIW,TIW,Tacoma Narrows Airport,Tacoma,WA,47.26741,-122.5773,295,1,5002,FAA,no
+KBVY,BVY,Beverly Regional Airport,Beverly / Danvers,MA,42.5842,-70.9165,107,2,5001,FAA,no
+KCCR,CCR,Buchanan Field,Concord,CA,37.9897,-122.057,26,4,5001,FAA,no
+KDTS,DSI,Destin Executive Airport,Destin,FL,30.4001,-86.4715,23,1,5001,FAA,no
+KRGA,,Central Kentucky Regional Airport,Richmond,KY,37.6308,-84.3323,1002,1,5001,FAA,no
+KLWM,LWM,Lawrence Municipal Airport,Lawrence,MA,42.7172,-71.1234,148,2,5001,FAA,no
+KPOU,POU,Dutchess County Airport,Poughkeepsie,NY,41.6266,-73.8842,164,3,5001,FAA,no
+KPWK,PWK,Chicago Executive Airport,Chicago/Prospect Heights/Wheeling,IL,42.11422,-87.90149,645,2,5001,FAA,no
+PAGK,GKN,Gulkana Airport,Gulkana,AK,62.15586,-145.45466,1586,2,5001,FAA,no
+PASX,SXQ,Soldotna Airport,Soldotna,AK,60.47494,-151.03847,113,2,5001,FAA,no
+PHNY,LNY,Lanai Airport,Lanai City,HI,20.78568,-156.95132,1308,1,5001,FAA,no
+KBPK,WMH,Ozark Regional Airport,Mountain Home,AR,36.3689,-92.4705,928,1,5000,FAA,no
+KCXY,HAR,Capital City Airport,Harrisburg,PA,40.2171,-76.8515,347,2,5000,FAA,no
+KEET,,Shelby County Airport,Alabaster,AL,33.177,-86.7828,586,1,5000,FAA,no
+KGFL,GFL,Floyd Bennett Memorial Airport,Glens Falls,NY,43.3412,-73.6103,328,2,5000,FAA,no
+KGON,GON,Groton New London Airport,Groton,CT,41.3301,-72.0451,9,2,5000,FAA,no
+KHQM,HQM,Bowerman Airport,Hoquiam,WA,46.9712,-123.937,18,1,5000,FAA,no
+KHXD,HHH,Hilton Head Airport,Hilton Head Island,SC,32.2244,-80.6975,19,1,5000,FAA,no
+KLND,LND,Hunt Field,Lander,WY,42.8152,-108.73,5589,1,5000,FAA,no
+KMCB,MCB,McComb-Pike County Airport / John E Lewis Field,McComb,MS,31.1785,-90.4719,413,1,5000,FAA,no
+KMPV,MPV,Edward F Knapp State Airport,Barre/Montpelier,VT,44.2035,-72.5623,1166,2,5000,FAA,no
+KRSL,RSL,Russell Municipal Airport,Russell,KS,38.8721,-98.8118,1864,2,5000,FAA,no
+KSSF,SSF,Stinson Municipal Airport,San Antonio,TX,29.337,-98.4711,578,2,5000,FAA,no
+PAKW,KLW,Klawock Airport,Klawock,AK,55.5792,-133.076,80,1,5000,FAA,no
+PAPH,PTH,Port Heiden Airport,Port Heiden,AK,56.95789,-158.63022,95,2,5000,FAA,no
+PAPM,PTU,Platinum Airport,Platinum,AK,59.01767,-161.82793,18,1,5000,FAA,no
+PFYU,FYU,Fort Yukon Airport,Fort Yukon,AK,66.57165,-145.24999,447,1,5000,FAA,no
+KPMP,PPM,Pompano Beach Airpark,Pompano Beach,FL,26.2471,-80.1111,19,3,4918,FAA,no
+KHHR,HHR,Jack Northrop Field Hawthorne Municipal Airport,Hawthorne,CA,33.9228,-118.335,66,1,4884,FAA,no
+KSFF,SFF,Felts Field,Spokane,WA,47.6829,-117.32192,1957,2,4499,FAA,no
+KSBS,SBS,Steamboat Springs Bob Adams Field,Steamboat Springs,CO,40.5163,-106.866,6882,1,4452,FAA,no
+KGAI,GAI,Montgomery County Airpark,Gaithersburg,MD,39.1683,-77.166,539,1,4202,FAA,no
+KOWD,OWD,Norwood Memorial Airport,Norwood,MA,42.1905,-71.1729,49,2,4007,FAA,no
+KARB,ARB,Ann Arbor Municipal Airport,Ann Arbor,MI,42.223,-83.7456,839,2,3505,FAA,no
+KSMO,SMO,Santa Monica Municipal Airport,Santa Monica,CA,34.0158,-118.451,170,1,3500,FAA,no
+KSQL,SQL,San Carlos Airport,San Carlos,CA,37.51313,-122.25084,6,1,2621,FAA,no
+KPAO,PAO,Palo Alto Airport,Palo Alto,CA,37.4611,-122.115,7,1,2441,FAA,no
